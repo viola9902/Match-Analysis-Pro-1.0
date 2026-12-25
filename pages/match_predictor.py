@@ -1,128 +1,161 @@
-import base64
-from pathlib import Path
+from datetime import date
+import numpy as np
 import streamlit as st
-from core.accumulator import devig_probs, evaluate_pick, record_match_prediction
 
-def _img_src(crest_bytes):
-    if not crest_bytes:
-        return "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' rx='16' fill='%231d4ed8'/><text x='32' y='40' font-size='20' fill='white' text-anchor='middle' font-family='sans-serif'>LG</text></svg>"
-    return "data:image/png;base64," + base64.b64encode(crest_bytes).decode()
+try:
+    from core.storage import persist_predictions_log
+except Exception:
+    persist_predictions_log = None
 
-def _add_to_slip(pick):
-    slip = st.session_state.setdefault("slip_items", [])
-    slip = [x for x in slip if x["match_id"] != pick["match_id"]]
-    slip.append(pick)
-    st.session_state["slip_items"] = slip
 
-def _save_prediction(record):
-    logs = st.session_state.setdefault("predictions_log", [])
-    logs = [x for x in logs if x["match_id"] != record["match_id"]]
-    logs.insert(0, record)
-    st.session_state["predictions_log"] = logs
+def _extract_teams(league_df) -> list[str]:
+    if league_df is None or getattr(league_df, "empty", True):
+        return []
+    teams = set()
+    for col in ("HomeTeam", "AwayTeam", "Home Team", "Away Team", "Home", "Away", "home_team", "away_team"):
+        if col in league_df.columns:
+            teams.update(league_df[col].dropna().astype(str).str.strip().tolist())
+    teams.discard("")
+    return sorted(teams)
 
-def _market_card(title, rows, key_prefix, meta, use_devig=True):
-    st.markdown(f'<div class="ma-market-card"><div style="font-weight:700;margin-bottom:8px;">{title}</div>', unsafe_allow_html=True)
-    odds_entered = []
-    for label, prob, odd_default in rows:
-        pct = prob * 100.0
-        c_lbl, c_odd = st.columns([2.2, 1])
-        with c_lbl:
-            st.markdown(f"**{label}** — `{pct:.1f}%` (Fair: `{1/max(prob,1e-4):.2f}`)")
-            st.markdown(f'<div class="ma-bar-bg"><div class="ma-bar-fill" style="width:{pct:.1f}%;background:#38bdf8;"></div></div>', unsafe_allow_html=True)
-        with c_odd:
-            odd = st.number_input("Odd", min_value=1.01, value=float(odd_default), step=0.05, key=f"{key_prefix}_{label}")
-        odds_entered.append(odd)
 
-    fair_probs = devig_probs(odds_entered) if use_devig else [1.0 / o for o in odds_entered]
-    for (label, prob, _), odd, f_prob in zip(rows, odds_entered, fair_probs):
-        pick = evaluate_pick(
-            meta["match_id"], meta["league"], meta["date"],
-            meta["home"], meta["away"], meta["market"],
-            label, prob, odd, fair_market_prob=f_prob if use_devig else None
-        )
-        cls = "ma-edge-pos" if pick["Edge %"] > 0 else "ma-edge-neg"
-        r1, r2 = st.columns([3.2, 1])
-        r1.markdown(f'<span class="{cls}">Edge: {pick["Edge %"]:+.1f}%</span> • EV: {pick["EV %"]:+.1f}%', unsafe_allow_html=True)
-        if r2.button("+ Slip", key=f"btn_{key_prefix}_{label}", use_container_width=True):
-            _add_to_slip(pick)
-            st.toast(f"Added: {label} ({odd:.2f})")
-    st.markdown("</div>", unsafe_allow_html=True)
+def _fmt_1x2(p) -> str:
+    if isinstance(p, (list, tuple, np.ndarray)) and len(p) >= 3:
+        return f"{p[0]*100:.0f}% / {p[1]*100:.0f}% / {p[2]*100:.0f}%"
+    if isinstance(p, dict):
+        h = p.get("H", p.get("1", 0.0))
+        d = p.get("D", p.get("X", 0.0))
+        a = p.get("A", p.get("2", 0.0))
+        return f"{h*100:.0f}% / {d*100:.0f}% / {a*100:.0f}%"
+    return "—"
 
-def render():
-    trained = st.session_state.get("trained", {})
-    leagues = st.session_state.get("leagues", {})
-    if not trained:
-        st.warning("Train a league first in Page 2.")
-        return
 
-    league_names = list(trained.keys())
-    default_idx = league_names.index(st.session_state.get("active_league", league_names[0])) if st.session_state.get("active_league") in league_names else 0
-    s1, s2 = st.columns([2, 1])
-    league = s1.selectbox("League", league_names, index=default_idx)
-    use_devig = s2.toggle("De-vig Odds", value=True)
+def _fmt_pair(p) -> str:
+    if isinstance(p, (list, tuple, np.ndarray)) and len(p) >= 2:
+        return f"{p[0]*100:.0f}% / {p[1]*100:.0f}%"
+    if isinstance(p, dict):
+        keys = list(p.keys())
+        a, b = p.get(keys[0], 0.0), p.get(keys[1], 0.0)
+        return f"{a*100:.0f}% / {b*100:.0f}%"
+    return "—"
 
-    bundle = trained[league]
-    full_df = bundle["full_df"]
-    teams = sorted(set(full_df["Home"]).union(set(full_df["Away"])))
-    upcoming = full_df[~full_df["Played"]].copy()
 
-    use_upcoming = st.toggle("Upcoming Autofill", value=len(upcoming) > 0)
-    if use_upcoming and len(upcoming) > 0:
-        upcoming["Label"] = upcoming["Date"].dt.strftime("%Y-%m-%d") + " | " + upcoming["Home"] + " vs " + upcoming["Away"]
-        sel = st.selectbox("Select Upcoming Match", upcoming["Label"].tolist())
-        row = upcoming[upcoming["Label"] == sel].iloc[0]
-        home, away, m_date = row["Home"], row["Away"], str(row["Date"])[:10]
-        X_row = row[bundle["feat_cols"]].values.reshape(1, -1)
-    else:
-        c1, c_swap, c2 = st.columns([4, 1, 4])
-        st.session_state.setdefault("swap_flag", False)
-        if c_swap.button("⇄ Swap", use_container_width=True):
-            st.session_state["swap_flag"] = not st.session_state["swap_flag"]
-        idx_a, idx_b = (1, 0) if st.session_state["swap_flag"] else (0, min(1, len(teams) - 1))
-        home = c1.selectbox("Home Team", teams, index=min(idx_a, len(teams) - 1))
-        away = c2.selectbox("Away Team", teams, index=min(idx_b, len(teams) - 1))
-        ref = full_df[(full_df["Home"] == home) | (full_df["Away"] == away)].iloc[-1]
-        m_date = str(ref["Date"])[:10]
-        X_row = ref[bundle["feat_cols"]].values.reshape(1, -1)
+def _compute_probs(bundle: dict, home: str, away: str) -> dict:
+    # لو الـ bundle فيه دالة توقع جاهزة استخدمها مباشرة
+    predict_fn = bundle.get("predict_fn")
+    if callable(predict_fn):
+        res = predict_fn(bundle, home, away)
+        if isinstance(res, dict):
+            return res
 
-    if home == away:
-        st.warning("Home and Away teams must be different.")
-        return
+    # Fallback آمن من مصفوفة الأهداف لو كانت موجودة داخل الـ bundle
+    matrix = bundle.get("score_matrix") or bundle.get("goals_matrix")
+    if matrix is not None:
+        mat = np.asarray(matrix, dtype=float)
+        if mat.ndim == 2 and mat.size > 0:
+            mat = mat / np.sum(mat)
+            h_win = float(np.tril(mat, -1).sum())
+            draw = float(np.trace(mat))
+            a_win = float(np.triu(mat, 1).sum())
 
-    w = bundle["dc_weight"]
-    dc_p = bundle["dc"].predict_markets(home, away)
-    def blend(k): return w * dc_p[k] + (1 - w) * bundle["xgb"][k].predict_proba(X_row)[0]
+            btts_y = float(mat[1:, 1:].sum())
+            idx = np.add.outer(np.arange(mat.shape[0]), np.arange(mat.shape[1]))
+            ou25_o = float(mat[idx > 2].sum())
+            ou35_o = float(mat[idx > 3].sum())
+            ou45_o = float(mat[idx > 4].sum())
 
-    probs = {
-        "1x2": blend("1x2"),
-        "btts": blend("btts"),
-        "o25": blend("o25"),
-        "o35": blend("o35"),
-        "o45": blend("o45"),
+            return {
+                "p_1x2": _fmt_1x2([h_win, draw, a_win]),
+                "p_btts": _fmt_pair([btts_y, 1.0 - btts_y]),
+                "p_ou25": _fmt_pair([ou25_o, 1.0 - ou25_o]),
+                "p_ou35": _fmt_pair([ou35_o, 1.0 - ou35_o]),
+                "p_ou45": _fmt_pair([ou45_o, 1.0 - ou45_o]),
+            }
+
+    return {
+        "p_1x2": "—",
+        "p_btts": "—",
+        "p_ou25": "—",
+        "p_ou35": "—",
+        "p_ou45": "—",
     }
 
-    banner_html = (
-        Path("assets/html/matchup_banner.html").read_text(encoding="utf-8")
-        .replace("{{CREST_SRC}}", _img_src(leagues.get(league, {}).get("crest")))
-        .replace("{{LEAGUE_NAME}}", league).replace("{{MATCH_DATE}}", m_date)
-        .replace("{{HOME_TEAM}}", home).replace("{{AWAY_TEAM}}", away)
-        .replace("{{DC_PCT}}", str(int(w * 100))).replace("{{XGB_PCT}}", str(int((1 - w) * 100)))
-        .replace("{{HOME_XG}}", f"{dc_p['xg'][0]:.2f}").replace("{{AWAY_XG}}", f"{dc_p['xg'][1]:.2f}")
+
+def render():
+    st.markdown("### 3. Match Predictor")
+
+    leagues = st.session_state.get("leagues", {})
+    trained = st.session_state.get("trained", {})
+
+    if not leagues:
+        st.warning("Upload a league CSV first in Page 1.")
+        return
+
+    # 1) سطر اسم الدوري فقط
+    league_names = list(leagues.keys())
+    default_idx = (
+        league_names.index(st.session_state["active_league"])
+        if st.session_state.get("active_league") in league_names
+        else 0
     )
-    st.markdown(banner_html, unsafe_allow_html=True)
+    league = st.selectbox("League", league_names, index=default_idx, key="mp_league")
+    st.session_state["active_league"] = league
 
-    match_id = f"{league}_{m_date}_{home}_{away}"
-    if st.button("💾 Save to Predictions Log", type="primary", use_container_width=True):
-        rec = record_match_prediction(match_id, league, m_date, home, away, dc_p["xg"], probs)
-        _save_prediction(rec)
-        st.success(f"Saved {home} vs {away} to Predictions Log (Pending).")
+    # 2) خانة التاريخ بجدول اختياري
+    match_date = st.date_input("Match Date", value=date.today(), key="mp_date")
 
-    base_meta = {"match_id": match_id, "league": league, "date": m_date, "home": home, "away": away}
-    col_a, col_b = st.columns(2)
-    with col_a:
-        _market_card("MARKET 1 • 1X2", [(f"Home ({home})", probs["1x2"][0], 2.10), ("Draw (X)", probs["1x2"][1], 3.30), (f"Away ({away})", probs["1x2"][2], 3.40)], f"{match_id}_1x2", {**base_meta, "market": "1X2"}, use_devig)
-        _market_card("MARKET 2 • BTTS", [("BTTS Yes", probs["btts"][1], 1.85), ("BTTS No", probs["btts"][0], 1.95)], f"{match_id}_btts", {**base_meta, "market": "BTTS"}, use_devig)
-    with col_b:
-        _market_card("MARKET 3 • OVER / UNDER 2.5", [("Over 2.5", probs["o25"][1], 1.95), ("Under 2.5", probs["o25"][0], 1.85)], f"{match_id}_o25", {**base_meta, "market": "O/U 2.5"}, use_devig)
-        _market_card("MARKET 4 • OVER / UNDER 3.5", [("Over 3.5", probs["o35"][1], 3.10), ("Under 3.5", probs["o35"][0], 1.35)], f"{match_id}_o35", {**base_meta, "market": "O/U 3.5"}, use_devig)
-        _market_card("MARKET 5 • OVER / UNDER 4.5", [("Over 4.5", probs["o45"][1], 5.50), ("Under 4.5", probs["o45"][0], 1.14)], f"{match_id}_o45", {**base_meta, "market": "O/U 4.5"}, use_devig)
+    # 3) خانة الفرق: شمال Home، يمين Away
+    teams = _extract_teams(leagues[league].get("df"))
+    col_home, col_away = st.columns(2)
+    with col_home:
+        home_team = st.selectbox("Home", teams or ["Home Team"], key="mp_home")
+    with col_away:
+        away_choices = [t for t in teams if t != home_team] if len(teams) > 1 else teams
+        away_team = st.selectbox("Away", away_choices or ["Away Team"], key="mp_away")
+
+    bundle = trained.get(league)
+    if not bundle:
+        st.info("Train this league in Page 2 first.")
+        return
+
+    if st.button("Predict & Save to Log", type="primary", use_container_width=True):
+        probs = _compute_probs(bundle, home_team, away_team)
+        record = {
+            "league": league,
+            "date": match_date.isoformat(),
+            "home": home_team,
+            "away": away_team,
+            "p_1x2": probs.get("p_1x2", "—"),
+            "p_btts": probs.get("p_btts", "—"),
+            "p_ou25": probs.get("p_ou25", "—"),
+            "p_ou35": probs.get("p_ou35", "—"),
+            "p_ou45": probs.get("p_ou45", "—"),
+            "status": "pending",
+            "hg": None,
+            "ag": None,
+        }
+        logs = st.session_state.setdefault("predictions_log", [])
+        logs.insert(0, record)
+        st.session_state["last_prediction"] = record
+
+        if callable(persist_predictions_log):
+            ok, msg = persist_predictions_log(logs)
+            if ok:
+                st.toast("Saved & synced to GitHub")
+            else:
+                st.warning(msg)
+        else:
+            st.success("Saved locally in session.")
+
+    last = st.session_state.get("last_prediction")
+    if last:
+        with st.container(border=True):
+            st.markdown(f"**{last['league']}** • `{last['date']}`")
+            st.markdown(f"### {last['home']} vs {last['away']}")
+            m1, m2, m3 = st.columns(3)
+            m1.metric("1X2 (H/D/A)", last["p_1x2"])
+            m2.metric("BTTS (Y/N)", last["p_btts"])
+            m3.metric("O/U 2.5", last["p_ou25"])
+            n1, n2 = st.columns(2)
+            n1.metric("O/U 3.5", last["p_ou35"])
+            n2.metric("O/U 4.5", last["p_ou45"])
