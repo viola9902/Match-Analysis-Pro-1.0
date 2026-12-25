@@ -7,6 +7,10 @@ import streamlit as st
 
 UPLOAD_DIR = "data/uploads"
 MODEL_DIR = "artifacts/models"
+LOG_DIR = "data/logs"
+PREDICTIONS_LOG_PATH = f"{LOG_DIR}/predictions_log.json"
+ACCUMULATOR_LOG_PATH = f"{LOG_DIR}/accumulator_log.json"
+
 
 
 def _github_cfg():
