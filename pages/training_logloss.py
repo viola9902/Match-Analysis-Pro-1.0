@@ -1,6 +1,8 @@
 import streamlit as st
 from core.data_loader import build_features
 from core.models import train_hybrid_bundle
+from core.storage import persist_trained_bundle
+
 
 def render():
     st.markdown("### 2. Training & Log-Loss")
@@ -21,7 +23,13 @@ def render():
             bundle = train_hybrid_bundle(feat_df, feat_cols, test_frac=test_frac, dc_weight=dc_weight)
             st.session_state.setdefault("trained", {})[league] = bundle
             st.session_state["active_league"] = league
+
         st.success(f"Trained {league} successfully.")
+        ok, msg = persist_trained_bundle(league, bundle)
+        if ok:
+            st.caption(msg)
+        else:
+            st.warning(msg)
 
     trained = st.session_state.get("trained", {}).get(league)
     if trained:
