@@ -12,7 +12,6 @@ PREDICTIONS_LOG_PATH = f"{LOG_DIR}/predictions_log.json"
 ACCUMULATOR_LOG_PATH = f"{LOG_DIR}/accumulator_log.json"
 
 
-
 def _github_cfg():
     secrets = st.secrets
     token = secrets.get("GITHUB_TOKEN") or os.getenv("GITHUB_TOKEN")
@@ -81,13 +80,23 @@ def download_github_bytes(path: str) -> bytes | None:
     r = requests.get(url, headers=_headers(token), params={"ref": branch}, timeout=20)
     if r.status_code != 200:
         return None
-    b64 = r.json().get("content", "")
-    return base64.b64decode(b64) if b64 else None
+    body = r.json()
+    b64 = body.get("content", "")
+    if not b64:
+        return None
+    try:
+        return base64.b64decode(b64.replace("\n", ""))
+    except Exception:
+        return None
+
+
+def _safe_name(name: str) -> str:
+    return "".join(c if c.isalnum() or c in ("-", "_") else "_" for c in name)
 
 
 def persist_uploaded_csv(league_name: str, csv_bytes: bytes):
     os.makedirs(UPLOAD_DIR, exist_ok=True)
-    safe = "".join(c if c.isalnum() or c in ("-", "_") else "_" for c in league_name)
+    safe = _safe_name(league_name)
     rel_path = f"{UPLOAD_DIR}/{safe}.csv"
     with open(rel_path, "wb") as f:
         f.write(csv_bytes)
@@ -96,51 +105,12 @@ def persist_uploaded_csv(league_name: str, csv_bytes: bytes):
 
 def persist_trained_bundle(league_name: str, bundle: dict):
     os.makedirs(MODEL_DIR, exist_ok=True)
-    safe = "".join(c if c.isalnum() or c in ("-", "_") else "_" for c in league_name)
+    safe = _safe_name(league_name)
     rel_path = f"{MODEL_DIR}/{safe}.pkl"
     raw = pickle.dumps(bundle, protocol=pickle.HIGHEST_PROTOCOL)
     with open(rel_path, "wb") as f:
         f.write(raw)
     return save_bytes_to_github(rel_path, raw, f"chore: save trained bundle for {league_name}")
-
-
-def restore_state_from_github(load_csv_bytes_fn):
-    if "leagues" not in st.session_state:
-        st.session_state["leagues"] = {}
-    if "trained" not in st.session_state:
-        st.session_state["trained"] = {}
-
-    if not st.session_state["leagues"]:
-        for item in list_github_dir(UPLOAD_DIR):
-            if item.get("type") == "file" and item.get("name", "").endswith(".csv"):
-                raw = download_github_bytes(item["path"])
-                if raw:
-                    league_name = item["name"][:-4]
-                    df = load_csv_bytes_fn(raw, item["name"])
-                    st.session_state["leagues"][league_name] = {"df": df}
-
-    if not st.session_state["trained"]:
-        for item in list_github_dir(MODEL_DIR):
-            if item.get("type") == "file" and item.get("name", "").endswith(".pkl"):
-                raw = download_github_bytes(item["path"])
-                if raw:
-                    league_name = item["name"][:-4]
-                    st.session_state["trained"][league_name] = pickle.loads(raw)
-                    LOG_DIR = "data/logs"
-PREDICTIONS_LOG_PATH = f"{LOG_DIR}/predictions_log.json"
-ACCUMULATOR_LOG_PATH = f"{LOG_DIR}/accumulator_log.json"
-
-
-def persist_predictions_log(records: list[dict]):
-    os.makedirs(LOG_DIR, exist_ok=True)
-    raw = json.dumps(records, ensure_ascii=False, indent=2, default=str).encode("utf-8")
-    with open(PREDICTIONS_LOG_PATH, "wb") as f:
-        f.write(raw)
-    return save_bytes_to_github(
-        PREDICTIONS_LOG_PATH,
-        raw,
-        "chore: sync predictions log",
-    )
 
 
 def restore_predictions_log() -> list[dict]:
@@ -153,3 +123,45 @@ def restore_predictions_log() -> list[dict]:
     except Exception:
         return []
 
+
+def restore_state_from_github(load_csv_bytes_fn):
+    st.session_state.setdefault("leagues", {})
+    st.session_state.setdefault("trained", {})
+
+    if not st.session_state["leagues"]:
+        for item in list_github_dir(UPLOAD_DIR):
+            if item.get("type") == "file" and item.get("name", "").endswith(".csv"):
+                raw = download_github_bytes(item["path"])
+                if raw:
+                    league_name = item["name"][:-4]
+                    try:
+                        df = load_csv_bytes_fn(raw, item["name"])
+                        st.session_state["leagues"][league_name] = {"df": df}
+                    except Exception:
+                        pass
+
+    if not st.session_state["trained"]:
+        for item in list_github_dir(MODEL_DIR):
+            if item.get("type") == "file" and item.get("name", "").endswith(".pkl"):
+                raw = download_github_bytes(item["path"])
+                if raw:
+                    league_name = item["name"][:-4]
+                    try:
+                        st.session_state["trained"][league_name] = pickle.loads(raw)
+                    except Exception:
+                        pass
+
+    if "predictions_log" not in st.session_state:
+        st.session_state["predictions_log"] = restore_predictions_log()
+
+
+def persist_predictions_log(records: list[dict]):
+    os.makedirs(LOG_DIR, exist_ok=True)
+    raw = json.dumps(records, ensure_ascii=False, indent=2, default=str).encode("utf-8")
+    with open(PREDICTIONS_LOG_PATH, "wb") as f:
+        f.write(raw)
+    return save_bytes_to_github(
+        PREDICTIONS_LOG_PATH,
+        raw,
+        "chore: sync predictions log",
+    )
