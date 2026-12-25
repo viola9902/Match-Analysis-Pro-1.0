@@ -112,7 +112,11 @@ def render():
         away_choices = [t for t in teams if t != home_team] if len(teams) > 1 else teams
         away_team = st.selectbox("Away", away_choices or ["Away Team"], key="mp_away")
 
-    bundle = trained.get(league)
+    bundle = (
+    trained.get(league)
+    or trained.get(league.replace(" ", "_"))
+    or trained.get(league.replace("_", " "))
+)
     if not bundle or not bundle.get("dc"):
         st.info("Train this league in Page 2 first.")
         return
