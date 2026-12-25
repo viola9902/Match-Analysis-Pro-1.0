@@ -4,6 +4,33 @@
     "date": "2026-12-26",
     "home": "Aston Villa",
     "away": "Leeds",
+    "xg": [
+      1.2,
+      0.98
+    ],
+    "p_1x2": "44% / 29% / 26%",
+    "p_btts": "48% / 52%",
+    "p_ou25": "51% / 49%",
+    "p_ou35": "22% / 78%",
+    "p_ou45": "11% / 89%",
+    "odds": {
+      "h": 2.31,
+      "d": 3.57,
+      "a": 3.3,
+      "btts_n": 2.1,
+      "btts_y": 1.67,
+      "o25_u": 1.99,
+      "o25_o": 1.94
+    },
+    "status": "pending",
+    "hg": null,
+    "ag": null
+  },
+  {
+    "league": "Premier_League",
+    "date": "2026-12-26",
+    "home": "Aston Villa",
+    "away": "Leeds",
     "p_1x2": "—",
     "p_btts": "—",
     "p_ou25": "—",
