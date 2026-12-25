@@ -1,5 +1,6 @@
 from datetime import date
 import numpy as np
+import pandas as pd
 import streamlit as st
 
 try:
@@ -8,77 +9,74 @@ except Exception:
     persist_predictions_log = None
 
 
-def _extract_teams(league_df) -> list[str]:
-    if league_df is None or getattr(league_df, "empty", True):
+def _extract_teams(df: pd.DataFrame | None) -> list[str]:
+    if df is None or getattr(df, "empty", True):
         return []
     teams = set()
-    for col in ("HomeTeam", "AwayTeam", "Home Team", "Away Team", "Home", "Away", "home_team", "away_team"):
-        if col in league_df.columns:
-            teams.update(league_df[col].dropna().astype(str).str.strip().tolist())
+    for h_col, a_col in (("Home", "Away"), ("HomeTeam", "AwayTeam"), ("Home Team", "Away Team")):
+        if h_col in df.columns and a_col in df.columns:
+            teams.update(df[h_col].dropna().astype(str).str.strip().tolist())
+            teams.update(df[a_col].dropna().astype(str).str.strip().tolist())
+            break
     teams.discard("")
     return sorted(teams)
 
 
-def _fmt_1x2(p) -> str:
-    if isinstance(p, (list, tuple, np.ndarray)) and len(p) >= 3:
-        return f"{p[0]*100:.0f}% / {p[1]*100:.0f}% / {p[2]*100:.0f}%"
-    if isinstance(p, dict):
-        h = p.get("H", p.get("1", 0.0))
-        d = p.get("D", p.get("X", 0.0))
-        a = p.get("A", p.get("2", 0.0))
-        return f"{h*100:.0f}% / {d*100:.0f}% / {a*100:.0f}%"
-    return "—"
+def _build_feature_row(df: pd.DataFrame | None, feat_cols: list[str], home: str, away: str) -> np.ndarray:
+    if not feat_cols:
+        return np.zeros((1, 0), dtype=float)
+    row = {c: 0.0 for c in feat_cols}
+    if df is not None and not df.empty:
+        h_col = "Home" if "Home" in df.columns else ("HomeTeam" if "HomeTeam" in df.columns else None)
+        a_col = "Away" if "Away" in df.columns else ("AwayTeam" if "AwayTeam" in df.columns else None)
+        if h_col:
+            h_rows = df[df[h_col].astype(str) == home]
+            if not h_rows.empty:
+                last_h = h_rows.iloc[-1]
+                for c in feat_cols:
+                    if c.startswith(("H_", "Home_")) and c in df.columns and pd.notna(last_h[c]):
+                        row[c] = float(last_h[c])
+        if a_col:
+            a_rows = df[df[a_col].astype(str) == away]
+            if not a_rows.empty:
+                last_a = a_rows.iloc[-1]
+                for c in feat_cols:
+                    if c.startswith(("A_", "Away_")) and c in df.columns and pd.notna(last_a[c]):
+                        row[c] = float(last_a[c])
+    return np.array([[row[c] for c in feat_cols]], dtype=float)
 
 
-def _fmt_pair(p) -> str:
-    if isinstance(p, (list, tuple, np.ndarray)) and len(p) >= 2:
-        return f"{p[0]*100:.0f}% / {p[1]*100:.0f}%"
-    if isinstance(p, dict):
-        keys = list(p.keys())
-        a, b = p.get(keys[0], 0.0), p.get(keys[1], 0.0)
-        return f"{a*100:.0f}% / {b*100:.0f}%"
-    return "—"
+def _blend_market(dc_p: np.ndarray, clf, X: np.ndarray, dc_w: float, is_multi: bool) -> np.ndarray:
+    dc_arr = np.asarray(dc_p, dtype=float)
+    if clf is None or X.shape[1] == 0:
+        return dc_arr
+    try:
+        xgb_p = clf.predict_proba(X)
+        if is_multi:
+            xgb_arr = np.asarray(xgb_p[0], dtype=float)
+        else:
+            p1 = float(xgb_p[0, 1]) if xgb_p.ndim == 2 and xgb_p.shape[1] > 1 else float(xgb_p[0])
+            xgb_arr = np.array([1.0 - p1, p1], dtype=float)
+        if xgb_arr.shape != dc_arr.shape:
+            return dc_arr
+        blended = dc_w * dc_arr + (1.0 - dc_w) * xgb_arr
+        s = blended.sum()
+        return blended / s if s > 0 else dc_arr
+    except Exception:
+        return dc_arr
 
 
-def _compute_probs(bundle: dict, home: str, away: str) -> dict:
-    # لو الـ bundle فيه دالة توقع جاهزة استخدمها مباشرة
-    predict_fn = bundle.get("predict_fn")
-    if callable(predict_fn):
-        res = predict_fn(bundle, home, away)
-        if isinstance(res, dict):
-            return res
+def _fmt_probs(arr: np.ndarray) -> str:
+    return " / ".join(f"{float(x) * 100:.0f}%" for x in arr)
 
-    # Fallback آمن من مصفوفة الأهداف لو كانت موجودة داخل الـ bundle
-    matrix = bundle.get("score_matrix") or bundle.get("goals_matrix")
-    if matrix is not None:
-        mat = np.asarray(matrix, dtype=float)
-        if mat.ndim == 2 and mat.size > 0:
-            mat = mat / np.sum(mat)
-            h_win = float(np.tril(mat, -1).sum())
-            draw = float(np.trace(mat))
-            a_win = float(np.triu(mat, 1).sum())
 
-            btts_y = float(mat[1:, 1:].sum())
-            idx = np.add.outer(np.arange(mat.shape[0]), np.arange(mat.shape[1]))
-            ou25_o = float(mat[idx > 2].sum())
-            ou35_o = float(mat[idx > 3].sum())
-            ou45_o = float(mat[idx > 4].sum())
-
-            return {
-                "p_1x2": _fmt_1x2([h_win, draw, a_win]),
-                "p_btts": _fmt_pair([btts_y, 1.0 - btts_y]),
-                "p_ou25": _fmt_pair([ou25_o, 1.0 - ou25_o]),
-                "p_ou35": _fmt_pair([ou35_o, 1.0 - ou35_o]),
-                "p_ou45": _fmt_pair([ou45_o, 1.0 - ou45_o]),
-            }
-
-    return {
-        "p_1x2": "—",
-        "p_btts": "—",
-        "p_ou25": "—",
-        "p_ou35": "—",
-        "p_ou45": "—",
-    }
+def _edge_str(prob_val: float, odd_val: float) -> str:
+    if odd_val <= 1.0:
+        return "—"
+    implied = 1.0 / odd_val
+    edge = (prob_val - implied) * 100.0
+    sign = "+" if edge >= 0 else ""
+    return f"Imp {implied*100:.0f}% | {sign}{edge:.1f}%"
 
 
 def render():
@@ -105,7 +103,8 @@ def render():
     match_date = st.date_input("Match Date", value=date.today(), key="mp_date")
 
     # 3) خانة الفرق: شمال Home، يمين Away
-    teams = _extract_teams(leagues[league].get("df"))
+    league_df = leagues[league].get("df")
+    teams = _extract_teams(league_df)
     col_home, col_away = st.columns(2)
     with col_home:
         home_team = st.selectbox("Home", teams or ["Home Team"], key="mp_home")
@@ -114,26 +113,59 @@ def render():
         away_team = st.selectbox("Away", away_choices or ["Away Team"], key="mp_away")
 
     bundle = trained.get(league)
-    if not bundle:
+    if not bundle or not bundle.get("dc"):
         st.info("Train this league in Page 2 first.")
         return
 
+    # إدخال Odds اختياري
+    use_odds = st.checkbox("Enter Odds (Optional)", value=False, key="mp_use_odds")
+    odds_data = {}
+    if use_odds:
+        with st.container(border=True):
+            o1, o2, o3 = st.columns(3)
+            odds_data["h"] = o1.number_input("Odd H", min_value=1.01, max_value=50.0, value=2.10, step=0.05, key="odd_h")
+            odds_data["d"] = o2.number_input("Odd D", min_value=1.01, max_value=50.0, value=3.40, step=0.05, key="odd_d")
+            odds_data["a"] = o3.number_input("Odd A", min_value=1.01, max_value=50.0, value=3.60, step=0.05, key="odd_a")
+
+            b1, b2, u1, u2 = st.columns(4)
+            odds_data["btts_n"] = b1.number_input("BTTS No", min_value=1.01, max_value=50.0, value=1.90, step=0.05, key="odd_btts_n")
+            odds_data["btts_y"] = b2.number_input("BTTS Yes", min_value=1.01, max_value=50.0, value=1.90, step=0.05, key="odd_btts_y")
+            odds_data["o25_u"] = u1.number_input("U 2.5", min_value=1.01, max_value=50.0, value=1.85, step=0.05, key="odd_u25")
+            odds_data["o25_o"] = u2.number_input("O 2.5", min_value=1.01, max_value=50.0, value=1.95, step=0.05, key="odd_o25")
+
     if st.button("Predict & Save to Log", type="primary", use_container_width=True):
-        probs = _compute_probs(bundle, home_team, away_team)
+        dc = bundle["dc"]
+        xgb_models = bundle.get("xgb") or {}
+        feat_cols = bundle.get("feat_cols") or []
+        dc_w = float(bundle.get("dc_weight", 0.65))
+        full_df = bundle.get("full_df") if bundle.get("full_df") is not None else league_df
+
+        dc_out = dc.predict_markets(home_team, away_team)
+        X_row = _build_feature_row(full_df, feat_cols, home_team, away_team)
+
+        p_1x2 = _blend_market(dc_out["1x2"], xgb_models.get("1x2"), X_row, dc_w, is_multi=True)
+        p_btts = _blend_market(dc_out["btts"], xgb_models.get("btts"), X_row, dc_w, is_multi=False)
+        p_o25 = _blend_market(dc_out["o25"], xgb_models.get("o25"), X_row, dc_w, is_multi=False)
+        p_o35 = _blend_market(dc_out["o35"], xgb_models.get("o35"), X_row, dc_w, is_multi=False)
+        p_o45 = _blend_market(dc_out["o45"], xgb_models.get("o45"), X_row, dc_w, is_multi=False)
+
         record = {
             "league": league,
             "date": match_date.isoformat(),
             "home": home_team,
             "away": away_team,
-            "p_1x2": probs.get("p_1x2", "—"),
-            "p_btts": probs.get("p_btts", "—"),
-            "p_ou25": probs.get("p_ou25", "—"),
-            "p_ou35": probs.get("p_ou35", "—"),
-            "p_ou45": probs.get("p_ou45", "—"),
+            "xg": [round(float(dc_out["xg"][0]), 2), round(float(dc_out["xg"][1]), 2)],
+            "p_1x2": _fmt_probs(p_1x2),
+            "p_btts": _fmt_probs(p_btts),
+            "p_ou25": _fmt_probs(p_o25),
+            "p_ou35": _fmt_probs(p_o35),
+            "p_ou45": _fmt_probs(p_o45),
+            "odds": odds_data if use_odds else None,
             "status": "pending",
             "hg": None,
             "ag": None,
         }
+
         logs = st.session_state.setdefault("predictions_log", [])
         logs.insert(0, record)
         st.session_state["last_prediction"] = record
@@ -152,10 +184,23 @@ def render():
         with st.container(border=True):
             st.markdown(f"**{last['league']}** • `{last['date']}`")
             st.markdown(f"### {last['home']} vs {last['away']}")
-            m1, m2, m3 = st.columns(3)
-            m1.metric("1X2 (H/D/A)", last["p_1x2"])
-            m2.metric("BTTS (Y/N)", last["p_btts"])
-            m3.metric("O/U 2.5", last["p_ou25"])
-            n1, n2 = st.columns(2)
-            n1.metric("O/U 3.5", last["p_ou35"])
-            n2.metric("O/U 4.5", last["p_ou45"])
+            if last.get("xg"):
+                st.caption(f"Expected Goals (DC xG): {last['xg'][0]} - {last['xg'][1]}")
+
+            c1, c2, c3 = st.columns(3)
+            c1.metric("1X2 (H/D/A)", last["p_1x2"])
+            c2.metric("BTTS (N/Y)", last["p_btts"])
+            c3.metric("O/U 2.5 (U/O)", last["p_ou25"])
+
+            c4, c5 = st.columns(2)
+            c4.metric("O/U 3.5 (U/O)", last["p_ou35"])
+            c5.metric("O/U 4.5 (U/O)", last["p_ou45"])
+
+            if last.get("odds"):
+                od = last["odds"]
+                p1 = [float(x.replace("%", "")) / 100.0 for x in last["p_1x2"].split("/")]
+                st.caption(
+                    f"Edge H: {_edge_str(p1[0], od['h'])} | "
+                    f"Edge D: {_edge_str(p1[1], od['d'])} | "
+                    f"Edge A: {_edge_str(p1[2], od['a'])}"
+                )
