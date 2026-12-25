@@ -1,6 +1,9 @@
 import base64
+import io
 from pathlib import Path
 import streamlit as st
+from core.data_loader import load_and_normalize_csvs
+from core.storage import restore_state_from_github
 from pages import (
     leagues_upload,
     training_logloss,
@@ -13,6 +16,9 @@ from pages import (
 
 st.session_state.setdefault("sidebar_open", True)
 st.session_state.setdefault("active_page", "3. Match Predictor")
+st.session_state.setdefault("leagues", {})
+st.session_state.setdefault("trained", {})
+st.session_state.setdefault("_github_restored", False)
 
 st.set_page_config(
     page_title="Match Analysis Pro 2027",
@@ -26,6 +32,17 @@ st.markdown(f"<style>{(ASSETS / 'css/theme_2027.css').read_text(encoding='utf-8'
 
 if not st.session_state["sidebar_open"]:
     st.markdown("<style>[data-testid='stSidebar']{display:none !important;}</style>", unsafe_allow_html=True)
+
+
+def _load_csv_bytes(raw_bytes: bytes, filename: str):
+    bio = io.BytesIO(raw_bytes)
+    bio.name = filename
+    return load_and_normalize_csvs([bio])
+
+
+if not st.session_state["_github_restored"]:
+    restore_state_from_github(_load_csv_bytes)
+    st.session_state["_github_restored"] = True
 
 PAGES = [
     ("1. Leagues & CSV", leagues_upload.render),
