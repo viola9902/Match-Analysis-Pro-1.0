@@ -1,4 +1,5 @@
 import base64
+import html
 import io
 from pathlib import Path
 import streamlit as st
@@ -63,6 +64,9 @@ crest_img = (
     if crest_bytes else '<div class="ma-pill-2027">2027</div>'
 )
 
+active_page_label = html.escape(str(st.session_state["active_page"]))
+league_label = html.escape(str(league))
+
 top_l, top_r = st.columns([8.6, 1.2])
 with top_l:
     st.markdown(
@@ -72,10 +76,10 @@ with top_l:
             {crest_img}
             <div>
               <div style="font-weight:800;font-size:1rem;">MATCH ANALYSIS PRO <span class="ma-pill-2027">2027</span></div>
-              <div style="font-size:0.78rem;color:#94a3b8;">{league} • Dixon-Coles + XGBoost</div>
+              <div style="font-size:0.78rem;color:#94a3b8;">{league_label} • Dixon-Coles + XGBoost</div>
             </div>
           </div>
-          <div style="font-size:0.8rem;color:#cbd5e1;">{st.session_state['active_page']}</div>
+          <div style="font-size:0.8rem;color:#cbd5e1;">{active_page_label}</div>
         </div>
         ''',
         unsafe_allow_html=True,
