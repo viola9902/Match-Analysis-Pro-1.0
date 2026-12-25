@@ -225,7 +225,7 @@ def _render_card(item: dict, idx: int, is_done: bool):
 
     market_cards = "".join(
         [
-            _market_card_html("1X2", ["H", "D", "A"], item.get("p_1x2"), 
+            _market_card_html("1X2", ["H", "D", "A"], item.get("p_1x2"), is_done, hg_int, ag_int),
             _market_card_html("BTTS", ["Yes", "No"], item.get("p_btts"), is_done, hg_int, ag_int),
             _market_card_html("O/U 2.5", ["Over", "Under"], item.get("p_ou25"), is_done, hg_int, ag_int),
             _market_card_html("O/U 3.5", ["Over", "Under"], item.get("p_ou35"), is_done, hg_int, ag_int),
