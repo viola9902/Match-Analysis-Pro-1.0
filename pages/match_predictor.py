@@ -156,10 +156,11 @@ def render():
             "away": away_team,
             "xg": [round(float(dc_out["xg"][0]), 2), round(float(dc_out["xg"][1]), 2)],
             "p_1x2": _fmt_probs(p_1x2),
-            "p_btts": _fmt_probs(p_btts),
-            "p_ou25": _fmt_probs(p_o25),
-            "p_ou35": _fmt_probs(p_o35),
-            "p_ou45": _fmt_probs(p_o45),
+            "p_btts": _fmt_probs(p_btts[::-1]),   # Yes / No
+            "p_ou25": _fmt_probs(p_o25[::-1]),   # Over / Under
+            "p_ou35": _fmt_probs(p_o35[::-1]),   # Over / Under
+            "p_ou45": _fmt_probs(p_o45[::-1]),   # Over / Under
+            
             "odds": odds_data if use_odds else None,
             "status": "pending",
             "hg": None,
@@ -189,12 +190,12 @@ def render():
 
             c1, c2, c3 = st.columns(3)
             c1.metric("1X2 (H/D/A)", last["p_1x2"])
-            c2.metric("BTTS (N/Y)", last["p_btts"])
-            c3.metric("O/U 2.5 (U/O)", last["p_ou25"])
+            c2.metric("BTTS (Y/N)", last["p_btts"])
+            c3.metric("O/U 2.5 (O/U)", last["p_ou25"])
 
             c4, c5 = st.columns(2)
-            c4.metric("O/U 3.5 (U/O)", last["p_ou35"])
-            c5.metric("O/U 4.5 (U/O)", last["p_ou45"])
+            c4.metric("O/U 3.5 (O/U)", last["p_ou35"])
+            c5.metric("O/U 4.5 (O/U)", last["p_ou45"])
 
             if last.get("odds"):
                 od = last["odds"]
