@@ -1,0 +1,1141 @@
+Date,Round,Location,Home,Away,HG,AG,Played
+2024-08-16 22:00:00,1,Old Trafford,Man Utd,Fulham,1.0,0.0,True
+2024-08-17 14:30:00,1,Portman Road,Ipswich,Liverpool,0.0,2.0,True
+2024-08-17 17:00:00,1,Goodison Park,Everton,Brighton,0.0,3.0,True
+2024-08-17 17:00:00,1,The City Ground,Nott'm Forest,Bournemouth,1.0,1.0,True
+2024-08-17 17:00:00,1,Emirates Stadium,Arsenal,Wolves,2.0,0.0,True
+2024-08-17 17:00:00,1,St. James' Park,Newcastle,Southampton,1.0,0.0,True
+2024-08-17 19:30:00,1,London Stadium,West Ham,Aston Villa,1.0,2.0,True
+2024-08-18 16:00:00,1,Gtech Community Stadium,Brentford,Crystal Palace,2.0,1.0,True
+2024-08-18 18:30:00,1,Stamford Bridge,Chelsea,Man City,0.0,2.0,True
+2024-08-19 22:00:00,1,King Power Stadium,Leicester,Spurs,1.0,1.0,True
+2024-08-24 14:30:00,2,American Express Stadium,Brighton,Man Utd,2.0,1.0,True
+2024-08-24 17:00:00,2,Tottenham Hotspur Stadium,Spurs,Everton,4.0,0.0,True
+2024-08-24 17:00:00,2,St. Mary's Stadium,Southampton,Nott'm Forest,0.0,1.0,True
+2024-08-24 17:00:00,2,Craven Cottage,Fulham,Leicester,2.0,1.0,True
+2024-08-24 17:00:00,2,Selhurst Park,Crystal Palace,West Ham,0.0,2.0,True
+2024-08-24 17:00:00,2,Etihad Stadium,Man City,Ipswich,4.0,1.0,True
+2024-08-24 19:30:00,2,Villa Park,Aston Villa,Arsenal,0.0,2.0,True
+2024-08-25 16:00:00,2,Vitality Stadium,Bournemouth,Newcastle,1.0,1.0,True
+2024-08-25 16:00:00,2,Molineux Stadium,Wolves,Chelsea,2.0,6.0,True
+2024-08-25 18:30:00,2,Anfield,Liverpool,Brentford,2.0,0.0,True
+2024-08-31 14:30:00,3,Emirates Stadium,Arsenal,Brighton,1.0,1.0,True
+2024-08-31 17:00:00,3,King Power Stadium,Leicester,Aston Villa,1.0,2.0,True
+2024-08-31 17:00:00,3,The City Ground,Nott'm Forest,Wolves,1.0,1.0,True
+2024-08-31 17:00:00,3,Goodison Park,Everton,Bournemouth,2.0,3.0,True
+2024-08-31 17:00:00,3,Portman Road,Ipswich,Fulham,1.0,1.0,True
+2024-08-31 17:00:00,3,Gtech Community Stadium,Brentford,Southampton,3.0,1.0,True
+2024-08-31 19:30:00,3,London Stadium,West Ham,Man City,1.0,3.0,True
+2024-09-01 15:30:00,3,St. James' Park,Newcastle,Spurs,2.0,1.0,True
+2024-09-01 15:30:00,3,Stamford Bridge,Chelsea,Crystal Palace,1.0,1.0,True
+2024-09-01 18:00:00,3,Old Trafford,Man Utd,Liverpool,0.0,3.0,True
+2024-09-14 14:30:00,4,St. Mary's Stadium,Southampton,Man Utd,0.0,3.0,True
+2024-09-14 17:00:00,4,Anfield,Liverpool,Nott'm Forest,0.0,1.0,True
+2024-09-14 17:00:00,4,Etihad Stadium,Man City,Brentford,2.0,1.0,True
+2024-09-14 17:00:00,4,Selhurst Park,Crystal Palace,Leicester,2.0,2.0,True
+2024-09-14 17:00:00,4,American Express Stadium,Brighton,Ipswich,0.0,0.0,True
+2024-09-14 17:00:00,4,Craven Cottage,Fulham,West Ham,1.0,1.0,True
+2024-09-14 19:30:00,4,Villa Park,Aston Villa,Everton,3.0,2.0,True
+2024-09-14 22:00:00,4,Vitality Stadium,Bournemouth,Chelsea,0.0,1.0,True
+2024-09-15 16:00:00,4,Tottenham Hotspur Stadium,Spurs,Arsenal,0.0,1.0,True
+2024-09-15 18:30:00,4,Molineux Stadium,Wolves,Newcastle,1.0,2.0,True
+2024-09-21 14:30:00,5,London Stadium,West Ham,Chelsea,0.0,3.0,True
+2024-09-21 17:00:00,5,Tottenham Hotspur Stadium,Spurs,Brentford,3.0,1.0,True
+2024-09-21 17:00:00,5,Villa Park,Aston Villa,Wolves,3.0,1.0,True
+2024-09-21 17:00:00,5,Craven Cottage,Fulham,Newcastle,3.0,1.0,True
+2024-09-21 17:00:00,5,King Power Stadium,Leicester,Everton,1.0,1.0,True
+2024-09-21 17:00:00,5,Anfield,Liverpool,Bournemouth,3.0,0.0,True
+2024-09-21 17:00:00,5,St. Mary's Stadium,Southampton,Ipswich,1.0,1.0,True
+2024-09-21 19:30:00,5,Selhurst Park,Crystal Palace,Man Utd,0.0,0.0,True
+2024-09-22 16:00:00,5,American Express Stadium,Brighton,Nott'm Forest,2.0,2.0,True
+2024-09-22 18:30:00,5,Etihad Stadium,Man City,Arsenal,2.0,2.0,True
+2024-09-28 14:30:00,6,St. James' Park,Newcastle,Man City,1.0,1.0,True
+2024-09-28 17:00:00,6,Emirates Stadium,Arsenal,Leicester,4.0,2.0,True
+2024-09-28 17:00:00,6,Gtech Community Stadium,Brentford,West Ham,1.0,1.0,True
+2024-09-28 17:00:00,6,Stamford Bridge,Chelsea,Brighton,4.0,2.0,True
+2024-09-28 17:00:00,6,Goodison Park,Everton,Crystal Palace,2.0,1.0,True
+2024-09-28 17:00:00,6,The City Ground,Nott'm Forest,Fulham,0.0,1.0,True
+2024-09-28 19:30:00,6,Molineux Stadium,Wolves,Liverpool,1.0,2.0,True
+2024-09-29 16:00:00,6,Portman Road,Ipswich,Aston Villa,2.0,2.0,True
+2024-09-29 18:30:00,6,Old Trafford,Man Utd,Spurs,0.0,3.0,True
+2024-09-30 22:00:00,6,Vitality Stadium,Bournemouth,Southampton,3.0,1.0,True
+2024-10-05 14:30:00,7,Selhurst Park,Crystal Palace,Liverpool,0.0,1.0,True
+2024-10-05 17:00:00,7,Emirates Stadium,Arsenal,Southampton,3.0,1.0,True
+2024-10-05 17:00:00,7,Gtech Community Stadium,Brentford,Wolves,5.0,3.0,True
+2024-10-05 17:00:00,7,King Power Stadium,Leicester,Bournemouth,1.0,0.0,True
+2024-10-05 17:00:00,7,Etihad Stadium,Man City,Fulham,3.0,2.0,True
+2024-10-05 17:00:00,7,London Stadium,West Ham,Ipswich,4.0,1.0,True
+2024-10-05 19:30:00,7,Goodison Park,Everton,Newcastle,0.0,0.0,True
+2024-10-06 16:00:00,7,Villa Park,Aston Villa,Man Utd,0.0,0.0,True
+2024-10-06 16:00:00,7,Stamford Bridge,Chelsea,Nott'm Forest,1.0,1.0,True
+2024-10-06 18:30:00,7,American Express Stadium,Brighton,Spurs,3.0,2.0,True
+2024-10-19 14:30:00,8,Tottenham Hotspur Stadium,Spurs,West Ham,4.0,1.0,True
+2024-10-19 17:00:00,8,Old Trafford,Man Utd,Brentford,2.0,1.0,True
+2024-10-19 17:00:00,8,St. James' Park,Newcastle,Brighton,0.0,1.0,True
+2024-10-19 17:00:00,8,St. Mary's Stadium,Southampton,Leicester,2.0,3.0,True
+2024-10-19 17:00:00,8,Craven Cottage,Fulham,Aston Villa,1.0,3.0,True
+2024-10-19 17:15:00,8,Portman Road,Ipswich,Everton,0.0,2.0,True
+2024-10-19 19:30:00,8,Vitality Stadium,Bournemouth,Arsenal,2.0,0.0,True
+2024-10-20 16:00:00,8,Molineux Stadium,Wolves,Man City,1.0,2.0,True
+2024-10-20 18:30:00,8,Anfield,Liverpool,Chelsea,2.0,1.0,True
+2024-10-21 22:00:00,8,The City Ground,Nott'm Forest,Crystal Palace,1.0,0.0,True
+2024-10-25 22:00:00,9,King Power Stadium,Leicester,Nott'm Forest,1.0,3.0,True
+2024-10-26 17:00:00,9,Etihad Stadium,Man City,Southampton,1.0,0.0,True
+2024-10-26 17:00:00,9,Gtech Community Stadium,Brentford,Ipswich,4.0,3.0,True
+2024-10-26 17:00:00,9,Villa Park,Aston Villa,Bournemouth,1.0,1.0,True
+2024-10-26 17:00:00,9,American Express Stadium,Brighton,Wolves,2.0,2.0,True
+2024-10-26 19:30:00,9,Goodison Park,Everton,Fulham,1.0,1.0,True
+2024-10-27 17:00:00,9,Stamford Bridge,Chelsea,Newcastle,2.0,1.0,True
+2024-10-27 17:00:00,9,Selhurst Park,Crystal Palace,Spurs,1.0,0.0,True
+2024-10-27 17:00:00,9,London Stadium,West Ham,Man Utd,2.0,1.0,True
+2024-10-27 19:30:00,9,Emirates Stadium,Arsenal,Liverpool,2.0,2.0,True
+2024-11-02 14:30:00,10,St. James' Park,Newcastle,Arsenal,1.0,0.0,True
+2024-11-02 17:00:00,10,Anfield,Liverpool,Brighton,2.0,1.0,True
+2024-11-02 17:00:00,10,St. Mary's Stadium,Southampton,Everton,1.0,0.0,True
+2024-11-02 17:00:00,10,The City Ground,Nott'm Forest,West Ham,3.0,0.0,True
+2024-11-02 17:00:00,10,Portman Road,Ipswich,Leicester,1.0,1.0,True
+2024-11-02 17:00:00,10,Vitality Stadium,Bournemouth,Man City,2.0,1.0,True
+2024-11-02 19:30:00,10,Molineux Stadium,Wolves,Crystal Palace,2.0,2.0,True
+2024-11-03 16:00:00,10,Tottenham Hotspur Stadium,Spurs,Aston Villa,4.0,1.0,True
+2024-11-03 18:30:00,10,Old Trafford,Man Utd,Chelsea,1.0,1.0,True
+2024-11-04 22:00:00,10,Craven Cottage,Fulham,Brentford,2.0,1.0,True
+2024-11-09 17:00:00,11,Gtech Community Stadium,Brentford,Bournemouth,3.0,2.0,True
+2024-11-09 17:00:00,11,Selhurst Park,Crystal Palace,Fulham,0.0,2.0,True
+2024-11-09 17:00:00,11,London Stadium,West Ham,Everton,0.0,0.0,True
+2024-11-09 17:00:00,11,Molineux Stadium,Wolves,Southampton,2.0,0.0,True
+2024-11-09 19:30:00,11,American Express Stadium,Brighton,Man City,2.0,1.0,True
+2024-11-09 22:00:00,11,Anfield,Liverpool,Aston Villa,2.0,0.0,True
+2024-11-10 16:00:00,11,Tottenham Hotspur Stadium,Spurs,Ipswich,1.0,2.0,True
+2024-11-10 16:00:00,11,The City Ground,Nott'm Forest,Newcastle,1.0,3.0,True
+2024-11-10 16:00:00,11,Old Trafford,Man Utd,Leicester,3.0,0.0,True
+2024-11-10 18:30:00,11,Stamford Bridge,Chelsea,Arsenal,1.0,1.0,True
+2024-11-23 14:30:00,12,King Power Stadium,Leicester,Chelsea,1.0,2.0,True
+2024-11-23 17:00:00,12,Emirates Stadium,Arsenal,Nott'm Forest,3.0,0.0,True
+2024-11-23 17:00:00,12,Villa Park,Aston Villa,Crystal Palace,2.0,2.0,True
+2024-11-23 17:00:00,12,Vitality Stadium,Bournemouth,Brighton,1.0,2.0,True
+2024-11-23 17:00:00,12,Goodison Park,Everton,Brentford,0.0,0.0,True
+2024-11-23 17:00:00,12,Craven Cottage,Fulham,Wolves,1.0,4.0,True
+2024-11-23 19:30:00,12,Etihad Stadium,Man City,Spurs,0.0,4.0,True
+2024-11-24 16:00:00,12,St. Mary's Stadium,Southampton,Liverpool,2.0,3.0,True
+2024-11-24 18:30:00,12,Portman Road,Ipswich,Man Utd,1.0,1.0,True
+2024-11-25 22:00:00,12,St. James' Park,Newcastle,West Ham,0.0,2.0,True
+2024-11-29 22:00:00,13,American Express Stadium,Brighton,Southampton,1.0,1.0,True
+2024-11-30 17:00:00,13,Gtech Community Stadium,Brentford,Leicester,4.0,1.0,True
+2024-11-30 17:00:00,13,Selhurst Park,Crystal Palace,Newcastle,1.0,1.0,True
+2024-11-30 17:00:00,13,The City Ground,Nott'm Forest,Ipswich,1.0,0.0,True
+2024-11-30 17:00:00,13,Molineux Stadium,Wolves,Bournemouth,2.0,4.0,True
+2024-11-30 19:30:00,13,London Stadium,West Ham,Arsenal,2.0,5.0,True
+2024-12-01 15:30:00,13,Stamford Bridge,Chelsea,Aston Villa,3.0,0.0,True
+2024-12-01 15:30:00,13,Old Trafford,Man Utd,Everton,4.0,0.0,True
+2024-12-01 15:30:00,13,Tottenham Hotspur Stadium,Spurs,Fulham,1.0,1.0,True
+2024-12-01 18:00:00,13,Anfield,Liverpool,Man City,2.0,0.0,True
+2024-12-03 21:30:00,14,Portman Road,Ipswich,Crystal Palace,0.0,1.0,True
+2024-12-03 22:15:00,14,King Power Stadium,Leicester,West Ham,3.0,1.0,True
+2024-12-04 21:30:00,14,Goodison Park,Everton,Wolves,4.0,0.0,True
+2024-12-04 21:30:00,14,Etihad Stadium,Man City,Nott'm Forest,3.0,0.0,True
+2024-12-04 21:30:00,14,St. James' Park,Newcastle,Liverpool,3.0,3.0,True
+2024-12-04 21:30:00,14,St. Mary's Stadium,Southampton,Chelsea,1.0,5.0,True
+2024-12-04 22:15:00,14,Emirates Stadium,Arsenal,Man Utd,2.0,0.0,True
+2024-12-04 22:15:00,14,Villa Park,Aston Villa,Brentford,3.0,1.0,True
+2024-12-05 21:30:00,14,Craven Cottage,Fulham,Brighton,3.0,1.0,True
+2024-12-05 22:15:00,14,Vitality Stadium,Bournemouth,Spurs,1.0,0.0,True
+2024-12-07 17:00:00,15,Selhurst Park,Crystal Palace,Man City,2.0,2.0,True
+2024-12-07 17:00:00,15,Gtech Community Stadium,Brentford,Newcastle,4.0,2.0,True
+2024-12-07 17:00:00,15,Villa Park,Aston Villa,Southampton,1.0,0.0,True
+2024-12-07 19:30:00,15,Old Trafford,Man Utd,Nott'm Forest,2.0,3.0,True
+2024-12-08 16:00:00,15,Portman Road,Ipswich,Bournemouth,1.0,2.0,True
+2024-12-08 16:00:00,15,King Power Stadium,Leicester,Brighton,2.0,2.0,True
+2024-12-08 16:00:00,15,Craven Cottage,Fulham,Arsenal,1.0,1.0,True
+2024-12-08 18:30:00,15,Tottenham Hotspur Stadium,Spurs,Chelsea,3.0,4.0,True
+2024-12-09 22:00:00,15,London Stadium,West Ham,Wolves,2.0,1.0,True
+2024-12-14 17:00:00,16,Emirates Stadium,Arsenal,Everton,0.0,0.0,True
+2024-12-14 17:00:00,16,Anfield,Liverpool,Fulham,2.0,2.0,True
+2024-12-14 17:00:00,16,St. James' Park,Newcastle,Leicester,4.0,0.0,True
+2024-12-14 17:00:00,16,Molineux Stadium,Wolves,Ipswich,1.0,2.0,True
+2024-12-14 19:30:00,16,The City Ground,Nott'm Forest,Aston Villa,2.0,1.0,True
+2024-12-15 16:00:00,16,American Express Stadium,Brighton,Crystal Palace,1.0,3.0,True
+2024-12-15 18:30:00,16,Etihad Stadium,Man City,Man Utd,1.0,2.0,True
+2024-12-15 21:00:00,16,Stamford Bridge,Chelsea,Brentford,2.0,1.0,True
+2024-12-15 21:00:00,16,St. Mary's Stadium,Southampton,Spurs,0.0,5.0,True
+2024-12-16 22:00:00,16,Vitality Stadium,Bournemouth,West Ham,1.0,1.0,True
+2024-12-21 14:30:00,17,Villa Park,Aston Villa,Man City,2.0,1.0,True
+2024-12-21 17:00:00,17,Gtech Community Stadium,Brentford,Nott'm Forest,0.0,2.0,True
+2024-12-21 17:00:00,17,Portman Road,Ipswich,Newcastle,0.0,4.0,True
+2024-12-21 17:00:00,17,London Stadium,West Ham,Brighton,1.0,1.0,True
+2024-12-21 19:30:00,17,Selhurst Park,Crystal Palace,Arsenal,1.0,5.0,True
+2024-12-22 16:00:00,17,Old Trafford,Man Utd,Bournemouth,0.0,3.0,True
+2024-12-22 16:00:00,17,Craven Cottage,Fulham,Southampton,0.0,0.0,True
+2024-12-22 16:00:00,17,Goodison Park,Everton,Chelsea,0.0,0.0,True
+2024-12-22 16:00:00,17,King Power Stadium,Leicester,Wolves,0.0,3.0,True
+2024-12-22 18:30:00,17,Tottenham Hotspur Stadium,Spurs,Liverpool,3.0,6.0,True
+2024-12-26 14:30:00,18,Etihad Stadium,Man City,Everton,1.0,1.0,True
+2024-12-26 17:00:00,18,Vitality Stadium,Bournemouth,Crystal Palace,0.0,0.0,True
+2024-12-26 17:00:00,18,Stamford Bridge,Chelsea,Fulham,1.0,2.0,True
+2024-12-26 17:00:00,18,St. James' Park,Newcastle,Aston Villa,3.0,0.0,True
+2024-12-26 17:00:00,18,The City Ground,Nott'm Forest,Spurs,1.0,0.0,True
+2024-12-26 17:00:00,18,St. Mary's Stadium,Southampton,West Ham,0.0,1.0,True
+2024-12-26 19:30:00,18,Molineux Stadium,Wolves,Man Utd,2.0,0.0,True
+2024-12-26 22:00:00,18,Anfield,Liverpool,Leicester,3.0,1.0,True
+2024-12-27 21:30:00,18,American Express Stadium,Brighton,Brentford,0.0,0.0,True
+2024-12-27 22:15:00,18,Emirates Stadium,Arsenal,Ipswich,1.0,0.0,True
+2024-12-29 16:30:00,19,King Power Stadium,Leicester,Man City,0.0,2.0,True
+2024-12-29 17:00:00,19,Selhurst Park,Crystal Palace,Southampton,2.0,1.0,True
+2024-12-29 17:00:00,19,Goodison Park,Everton,Nott'm Forest,0.0,2.0,True
+2024-12-29 17:00:00,19,Craven Cottage,Fulham,Bournemouth,2.0,2.0,True
+2024-12-29 17:00:00,19,Tottenham Hotspur Stadium,Spurs,Wolves,2.0,2.0,True
+2024-12-29 19:15:00,19,London Stadium,West Ham,Liverpool,0.0,5.0,True
+2024-12-30 21:45:00,19,Villa Park,Aston Villa,Brighton,2.0,2.0,True
+2024-12-30 21:45:00,19,Portman Road,Ipswich,Chelsea,2.0,0.0,True
+2024-12-30 22:00:00,19,Old Trafford,Man Utd,Newcastle,0.0,2.0,True
+2025-01-01 19:30:00,19,Gtech Community Stadium,Brentford,Arsenal,1.0,3.0,True
+2025-01-04 14:30:00,20,Tottenham Hotspur Stadium,Spurs,Newcastle,1.0,2.0,True
+2025-01-04 17:00:00,20,Selhurst Park,Crystal Palace,Chelsea,1.0,1.0,True
+2025-01-04 17:00:00,20,Vitality Stadium,Bournemouth,Everton,1.0,0.0,True
+2025-01-04 17:00:00,20,Villa Park,Aston Villa,Leicester,2.0,1.0,True
+2025-01-04 17:00:00,20,St. Mary's Stadium,Southampton,Brentford,0.0,5.0,True
+2025-01-04 17:00:00,20,Etihad Stadium,Man City,West Ham,4.0,1.0,True
+2025-01-04 19:30:00,20,American Express Stadium,Brighton,Arsenal,1.0,1.0,True
+2025-01-05 16:00:00,20,Craven Cottage,Fulham,Ipswich,2.0,2.0,True
+2025-01-05 18:30:00,20,Anfield,Liverpool,Man Utd,2.0,2.0,True
+2025-01-06 22:00:00,20,Molineux Stadium,Wolves,Nott'm Forest,0.0,3.0,True
+2025-01-14 21:30:00,21,Stamford Bridge,Chelsea,Bournemouth,2.0,2.0,True
+2025-01-14 21:30:00,21,Gtech Community Stadium,Brentford,Man City,2.0,2.0,True
+2025-01-14 21:30:00,21,London Stadium,West Ham,Fulham,3.0,2.0,True
+2025-01-14 22:00:00,21,The City Ground,Nott'm Forest,Liverpool,1.0,1.0,True
+2025-01-15 21:30:00,21,King Power Stadium,Leicester,Crystal Palace,0.0,2.0,True
+2025-01-15 21:30:00,21,St. James' Park,Newcastle,Wolves,3.0,0.0,True
+2025-01-15 21:30:00,21,Goodison Park,Everton,Aston Villa,0.0,1.0,True
+2025-01-15 22:00:00,21,Emirates Stadium,Arsenal,Spurs,2.0,1.0,True
+2025-01-16 21:30:00,21,Portman Road,Ipswich,Brighton,0.0,2.0,True
+2025-01-16 22:00:00,21,Old Trafford,Man Utd,Southampton,3.0,1.0,True
+2025-01-18 14:30:00,22,St. James' Park,Newcastle,Bournemouth,1.0,4.0,True
+2025-01-18 17:00:00,22,London Stadium,West Ham,Crystal Palace,0.0,2.0,True
+2025-01-18 17:00:00,22,Gtech Community Stadium,Brentford,Liverpool,0.0,2.0,True
+2025-01-18 17:00:00,22,King Power Stadium,Leicester,Fulham,0.0,2.0,True
+2025-01-18 19:30:00,22,Emirates Stadium,Arsenal,Aston Villa,2.0,2.0,True
+2025-01-19 16:00:00,22,Goodison Park,Everton,Spurs,3.0,2.0,True
+2025-01-19 16:00:00,22,Old Trafford,Man Utd,Brighton,1.0,3.0,True
+2025-01-19 16:00:00,22,The City Ground,Nott'm Forest,Southampton,3.0,2.0,True
+2025-01-19 18:30:00,22,Portman Road,Ipswich,Man City,0.0,6.0,True
+2025-01-20 22:00:00,22,Stamford Bridge,Chelsea,Wolves,3.0,1.0,True
+2025-01-25 17:00:00,23,Molineux Stadium,Wolves,Arsenal,0.0,1.0,True
+2025-01-25 17:00:00,23,Anfield,Liverpool,Ipswich,4.0,1.0,True
+2025-01-25 17:00:00,23,Vitality Stadium,Bournemouth,Nott'm Forest,5.0,0.0,True
+2025-01-25 17:00:00,23,St. Mary's Stadium,Southampton,Newcastle,1.0,3.0,True
+2025-01-25 17:00:00,23,American Express Stadium,Brighton,Everton,0.0,1.0,True
+2025-01-25 19:30:00,23,Etihad Stadium,Man City,Chelsea,3.0,1.0,True
+2025-01-26 16:00:00,23,Tottenham Hotspur Stadium,Spurs,Leicester,1.0,2.0,True
+2025-01-26 16:00:00,23,Selhurst Park,Crystal Palace,Brentford,1.0,2.0,True
+2025-01-26 18:30:00,23,Villa Park,Aston Villa,West Ham,1.0,1.0,True
+2025-01-26 21:00:00,23,Craven Cottage,Fulham,Man Utd,0.0,1.0,True
+2025-02-01 14:30:00,24,The City Ground,Nott'm Forest,Brighton,7.0,0.0,True
+2025-02-01 17:00:00,24,Portman Road,Ipswich,Southampton,1.0,2.0,True
+2025-02-01 17:00:00,24,St. James' Park,Newcastle,Fulham,1.0,2.0,True
+2025-02-01 17:00:00,24,Vitality Stadium,Bournemouth,Liverpool,0.0,2.0,True
+2025-02-01 17:00:00,24,Goodison Park,Everton,Leicester,4.0,0.0,True
+2025-02-01 19:30:00,24,Molineux Stadium,Wolves,Aston Villa,2.0,0.0,True
+2025-02-02 16:00:00,24,Gtech Community Stadium,Brentford,Spurs,0.0,2.0,True
+2025-02-02 16:00:00,24,Old Trafford,Man Utd,Crystal Palace,0.0,2.0,True
+2025-02-02 18:30:00,24,Emirates Stadium,Arsenal,Man City,5.0,1.0,True
+2025-02-03 22:00:00,24,Stamford Bridge,Chelsea,West Ham,2.0,1.0,True
+2025-02-12 21:30:00,15,Goodison Park,Everton,Liverpool,2.0,2.0,True
+2025-02-14 22:00:00,25,American Express Stadium,Brighton,Chelsea,3.0,0.0,True
+2025-02-15 14:30:00,25,King Power Stadium,Leicester,Arsenal,0.0,2.0,True
+2025-02-15 17:00:00,25,Etihad Stadium,Man City,Newcastle,4.0,0.0,True
+2025-02-15 17:00:00,25,Craven Cottage,Fulham,Nott'm Forest,2.0,1.0,True
+2025-02-15 17:00:00,25,Villa Park,Aston Villa,Ipswich,1.0,1.0,True
+2025-02-15 17:00:00,25,London Stadium,West Ham,Brentford,0.0,1.0,True
+2025-02-15 17:00:00,25,St. Mary's Stadium,Southampton,Bournemouth,1.0,3.0,True
+2025-02-15 19:30:00,25,Selhurst Park,Crystal Palace,Everton,1.0,2.0,True
+2025-02-16 16:00:00,25,Anfield,Liverpool,Wolves,2.0,1.0,True
+2025-02-16 18:30:00,25,Tottenham Hotspur Stadium,Spurs,Man Utd,1.0,0.0,True
+2025-02-19 21:30:00,29,Villa Park,Aston Villa,Liverpool,2.0,2.0,True
+2025-02-21 22:00:00,26,King Power Stadium,Leicester,Brentford,0.0,4.0,True
+2025-02-22 14:30:00,26,Goodison Park,Everton,Man Utd,2.0,2.0,True
+2025-02-22 17:00:00,26,St. Mary's Stadium,Southampton,Brighton,0.0,4.0,True
+2025-02-22 17:00:00,26,Craven Cottage,Fulham,Crystal Palace,0.0,2.0,True
+2025-02-22 17:00:00,26,Vitality Stadium,Bournemouth,Wolves,0.0,1.0,True
+2025-02-22 17:00:00,26,Emirates Stadium,Arsenal,West Ham,0.0,1.0,True
+2025-02-22 17:00:00,26,Portman Road,Ipswich,Spurs,1.0,4.0,True
+2025-02-22 19:30:00,26,Villa Park,Aston Villa,Chelsea,2.0,1.0,True
+2025-02-23 16:00:00,26,St. James' Park,Newcastle,Nott'm Forest,4.0,3.0,True
+2025-02-23 18:30:00,26,Etihad Stadium,Man City,Liverpool,0.0,2.0,True
+2025-02-25 21:30:00,27,American Express Stadium,Brighton,Bournemouth,2.0,1.0,True
+2025-02-25 21:30:00,27,Molineux Stadium,Wolves,Fulham,1.0,2.0,True
+2025-02-25 21:30:00,27,Selhurst Park,Crystal Palace,Aston Villa,4.0,1.0,True
+2025-02-25 22:15:00,27,Stamford Bridge,Chelsea,Southampton,4.0,0.0,True
+2025-02-26 21:30:00,27,Old Trafford,Man Utd,Ipswich,3.0,2.0,True
+2025-02-26 21:30:00,27,The City Ground,Nott'm Forest,Arsenal,0.0,0.0,True
+2025-02-26 21:30:00,27,Gtech Community Stadium,Brentford,Everton,1.0,1.0,True
+2025-02-26 21:30:00,27,Tottenham Hotspur Stadium,Spurs,Man City,0.0,1.0,True
+2025-02-26 22:15:00,27,Anfield,Liverpool,Newcastle,2.0,0.0,True
+2025-02-27 22:00:00,27,London Stadium,West Ham,Leicester,2.0,0.0,True
+2025-03-08 14:30:00,28,The City Ground,Nott'm Forest,Man City,1.0,0.0,True
+2025-03-08 17:00:00,28,Selhurst Park,Crystal Palace,Ipswich,1.0,0.0,True
+2025-03-08 17:00:00,28,Anfield,Liverpool,Southampton,3.0,1.0,True
+2025-03-08 17:00:00,28,American Express Stadium,Brighton,Fulham,2.0,1.0,True
+2025-03-08 19:30:00,28,Gtech Community Stadium,Brentford,Aston Villa,0.0,1.0,True
+2025-03-08 22:00:00,28,Molineux Stadium,Wolves,Everton,1.0,1.0,True
+2025-03-09 16:00:00,28,Stamford Bridge,Chelsea,Leicester,1.0,0.0,True
+2025-03-09 16:00:00,28,Tottenham Hotspur Stadium,Spurs,Bournemouth,2.0,2.0,True
+2025-03-09 18:30:00,28,Old Trafford,Man Utd,Arsenal,1.0,1.0,True
+2025-03-10 22:00:00,28,London Stadium,West Ham,Newcastle,0.0,1.0,True
+2025-03-15 17:00:00,29,Goodison Park,Everton,West Ham,1.0,1.0,True
+2025-03-15 17:00:00,29,Portman Road,Ipswich,Nott'm Forest,2.0,4.0,True
+2025-03-15 17:00:00,29,Etihad Stadium,Man City,Brighton,2.0,2.0,True
+2025-03-15 17:00:00,29,St. Mary's Stadium,Southampton,Wolves,1.0,2.0,True
+2025-03-15 19:30:00,29,Vitality Stadium,Bournemouth,Brentford,1.0,2.0,True
+2025-03-16 15:30:00,29,Emirates Stadium,Arsenal,Chelsea,1.0,0.0,True
+2025-03-16 15:30:00,29,Craven Cottage,Fulham,Spurs,2.0,0.0,True
+2025-03-16 21:00:00,29,King Power Stadium,Leicester,Man Utd,0.0,3.0,True
+2025-04-01 20:45:00,30,Molineux Stadium,Wolves,West Ham,1.0,0.0,True
+2025-04-01 20:45:00,30,Emirates Stadium,Arsenal,Fulham,2.0,1.0,True
+2025-04-01 21:00:00,30,The City Ground,Nott'm Forest,Man Utd,1.0,0.0,True
+2025-04-02 20:45:00,30,Vitality Stadium,Bournemouth,Ipswich,1.0,2.0,True
+2025-04-02 20:45:00,30,American Express Stadium,Brighton,Aston Villa,0.0,3.0,True
+2025-04-02 20:45:00,30,Etihad Stadium,Man City,Leicester,2.0,0.0,True
+2025-04-02 20:45:00,30,St. James' Park,Newcastle,Brentford,2.0,1.0,True
+2025-04-02 20:45:00,30,St. Mary's Stadium,Southampton,Crystal Palace,1.0,1.0,True
+2025-04-02 21:00:00,30,Anfield,Liverpool,Everton,1.0,0.0,True
+2025-04-03 21:00:00,30,Stamford Bridge,Chelsea,Spurs,1.0,0.0,True
+2025-04-05 13:30:00,31,Goodison Park,Everton,Arsenal,1.0,1.0,True
+2025-04-05 16:00:00,31,Selhurst Park,Crystal Palace,Brighton,2.0,1.0,True
+2025-04-05 16:00:00,31,Portman Road,Ipswich,Wolves,1.0,2.0,True
+2025-04-05 16:00:00,31,London Stadium,West Ham,Bournemouth,2.0,2.0,True
+2025-04-05 18:30:00,31,Villa Park,Aston Villa,Nott'm Forest,2.0,1.0,True
+2025-04-06 15:00:00,31,Craven Cottage,Fulham,Liverpool,3.0,2.0,True
+2025-04-06 15:00:00,31,Tottenham Hotspur Stadium,Spurs,Southampton,3.0,1.0,True
+2025-04-06 15:00:00,31,Gtech Community Stadium,Brentford,Chelsea,0.0,0.0,True
+2025-04-06 17:30:00,31,Old Trafford,Man Utd,Man City,0.0,0.0,True
+2025-04-07 21:00:00,31,King Power Stadium,Leicester,Newcastle,0.0,3.0,True
+2025-04-12 13:30:00,32,Etihad Stadium,Man City,Crystal Palace,5.0,2.0,True
+2025-04-12 16:00:00,32,American Express Stadium,Brighton,Leicester,2.0,2.0,True
+2025-04-12 16:00:00,32,The City Ground,Nott'm Forest,Everton,0.0,1.0,True
+2025-04-12 16:00:00,32,St. Mary's Stadium,Southampton,Aston Villa,0.0,3.0,True
+2025-04-12 18:30:00,32,Emirates Stadium,Arsenal,Brentford,1.0,1.0,True
+2025-04-13 15:00:00,32,Stamford Bridge,Chelsea,Ipswich,2.0,2.0,True
+2025-04-13 15:00:00,32,Anfield,Liverpool,West Ham,2.0,1.0,True
+2025-04-13 15:00:00,32,Molineux Stadium,Wolves,Spurs,4.0,2.0,True
+2025-04-13 17:30:00,32,St. James' Park,Newcastle,Man Utd,4.0,1.0,True
+2025-04-14 21:00:00,32,Vitality Stadium,Bournemouth,Fulham,1.0,0.0,True
+2025-04-16 20:30:00,29,St. James' Park,Newcastle,Crystal Palace,5.0,0.0,True
+2025-04-19 16:00:00,33,Goodison Park,Everton,Man City,0.0,2.0,True
+2025-04-19 16:00:00,33,London Stadium,West Ham,Southampton,1.0,1.0,True
+2025-04-19 16:00:00,33,Selhurst Park,Crystal Palace,Bournemouth,0.0,0.0,True
+2025-04-19 16:00:00,33,Gtech Community Stadium,Brentford,Brighton,4.0,2.0,True
+2025-04-19 18:30:00,33,Villa Park,Aston Villa,Newcastle,4.0,1.0,True
+2025-04-20 15:00:00,33,Craven Cottage,Fulham,Chelsea,1.0,2.0,True
+2025-04-20 15:00:00,33,Portman Road,Ipswich,Arsenal,0.0,4.0,True
+2025-04-20 15:00:00,33,Old Trafford,Man Utd,Wolves,0.0,1.0,True
+2025-04-20 17:30:00,33,King Power Stadium,Leicester,Liverpool,0.0,1.0,True
+2025-04-21 21:00:00,33,Tottenham Hotspur Stadium,Spurs,Nott'm Forest,1.0,2.0,True
+2025-04-22 21:00:00,34,Etihad Stadium,Man City,Aston Villa,2.0,1.0,True
+2025-04-23 21:00:00,34,Emirates Stadium,Arsenal,Crystal Palace,2.0,2.0,True
+2025-04-26 14:30:00,34,Stamford Bridge,Chelsea,Everton,1.0,0.0,True
+2025-04-26 17:00:00,34,Molineux Stadium,Wolves,Leicester,3.0,0.0,True
+2025-04-26 17:00:00,34,St. Mary's Stadium,Southampton,Fulham,1.0,2.0,True
+2025-04-26 17:00:00,34,St. James' Park,Newcastle,Ipswich,3.0,0.0,True
+2025-04-26 17:00:00,34,American Express Stadium,Brighton,West Ham,3.0,2.0,True
+2025-04-27 16:00:00,34,Vitality Stadium,Bournemouth,Man Utd,1.0,1.0,True
+2025-04-27 18:30:00,34,Anfield,Liverpool,Spurs,5.0,1.0,True
+2025-05-01 21:30:00,34,The City Ground,Nott'm Forest,Brentford,0.0,2.0,True
+2025-05-02 22:00:00,35,Etihad Stadium,Man City,Wolves,1.0,0.0,True
+2025-05-03 14:30:00,35,Villa Park,Aston Villa,Fulham,1.0,0.0,True
+2025-05-03 17:00:00,35,Goodison Park,Everton,Ipswich,2.0,2.0,True
+2025-05-03 17:00:00,35,King Power Stadium,Leicester,Southampton,2.0,0.0,True
+2025-05-03 19:30:00,35,Emirates Stadium,Arsenal,Bournemouth,1.0,2.0,True
+2025-05-04 16:00:00,35,Gtech Community Stadium,Brentford,Man Utd,4.0,3.0,True
+2025-05-04 16:00:00,35,American Express Stadium,Brighton,Newcastle,1.0,1.0,True
+2025-05-04 16:00:00,35,London Stadium,West Ham,Spurs,1.0,1.0,True
+2025-05-04 18:30:00,35,Stamford Bridge,Chelsea,Liverpool,3.0,1.0,True
+2025-05-05 22:00:00,35,Selhurst Park,Crystal Palace,Nott'm Forest,1.0,1.0,True
+2025-05-10 17:00:00,36,Molineux Stadium,Wolves,Brighton,0.0,2.0,True
+2025-05-10 17:00:00,36,Portman Road,Ipswich,Brentford,0.0,1.0,True
+2025-05-10 17:00:00,36,Craven Cottage,Fulham,Everton,1.0,3.0,True
+2025-05-10 17:00:00,36,St. Mary's Stadium,Southampton,Man City,0.0,0.0,True
+2025-05-10 19:30:00,36,Vitality Stadium,Bournemouth,Aston Villa,0.0,1.0,True
+2025-05-11 14:00:00,36,St. James' Park,Newcastle,Chelsea,2.0,0.0,True
+2025-05-11 16:15:00,36,Old Trafford,Man Utd,West Ham,0.0,2.0,True
+2025-05-11 16:15:00,36,The City Ground,Nott'm Forest,Leicester,2.0,2.0,True
+2025-05-11 16:15:00,36,Tottenham Hotspur Stadium,Spurs,Crystal Palace,0.0,2.0,True
+2025-05-11 18:30:00,36,Anfield,Liverpool,Arsenal,2.0,2.0,True
+2025-05-16 21:30:00,37,Villa Park,Aston Villa,Spurs,2.0,0.0,True
+2025-05-16 22:15:00,37,Stamford Bridge,Chelsea,Man Utd,1.0,0.0,True
+2025-05-18 14:00:00,37,Goodison Park,Everton,Southampton,2.0,0.0,True
+2025-05-18 16:15:00,37,London Stadium,West Ham,Nott'm Forest,1.0,2.0,True
+2025-05-18 17:00:00,37,Gtech Community Stadium,Brentford,Fulham,2.0,3.0,True
+2025-05-18 17:00:00,37,King Power Stadium,Leicester,Ipswich,2.0,0.0,True
+2025-05-18 18:30:00,37,Emirates Stadium,Arsenal,Newcastle,1.0,0.0,True
+2025-05-19 22:00:00,37,American Express Stadium,Brighton,Liverpool,3.0,2.0,True
+2025-05-20 22:00:00,37,Selhurst Park,Crystal Palace,Wolves,4.0,2.0,True
+2025-05-20 22:00:00,37,Etihad Stadium,Man City,Bournemouth,3.0,1.0,True
+2025-05-25 18:00:00,38,Vitality Stadium,Bournemouth,Leicester,2.0,0.0,True
+2025-05-25 18:00:00,38,Portman Road,Ipswich,West Ham,1.0,3.0,True
+2025-05-25 18:00:00,38,Anfield,Liverpool,Crystal Palace,1.0,1.0,True
+2025-05-25 18:00:00,38,Old Trafford,Man Utd,Aston Villa,2.0,0.0,True
+2025-05-25 18:00:00,38,St. James' Park,Newcastle,Everton,0.0,1.0,True
+2025-05-25 18:00:00,38,The City Ground,Nott'm Forest,Chelsea,0.0,1.0,True
+2025-05-25 18:00:00,38,St. Mary's Stadium,Southampton,Arsenal,1.0,2.0,True
+2025-05-25 18:00:00,38,Tottenham Hotspur Stadium,Spurs,Brighton,1.0,4.0,True
+2025-05-25 18:00:00,38,Molineux Stadium,Wolves,Brentford,1.0,1.0,True
+2025-05-25 18:00:00,38,Craven Cottage,Fulham,Man City,0.0,2.0,True
+2025-08-15 22:00:00,1,Anfield,Liverpool,Bournemouth,4.0,2.0,True
+2025-08-16 14:30:00,1,Villa Park,Aston Villa,Newcastle,0.0,0.0,True
+2025-08-16 17:00:00,1,Tottenham Hotspur Stadium,Spurs,Burnley,3.0,0.0,True
+2025-08-16 17:00:00,1,American Express Stadium,Brighton,Fulham,1.0,1.0,True
+2025-08-16 17:00:00,1,Stadium of Light,Sunderland,West Ham,3.0,0.0,True
+2025-08-16 19:30:00,1,Molineux Stadium,Wolves,Man City,0.0,4.0,True
+2025-08-17 16:00:00,1,Stamford Bridge,Chelsea,Crystal Palace,0.0,0.0,True
+2025-08-17 16:00:00,1,The City Ground,Nott'm Forest,Brentford,3.0,1.0,True
+2025-08-17 18:30:00,1,Old Trafford,Man Utd,Arsenal,0.0,1.0,True
+2025-08-18 22:00:00,1,Elland Road,Leeds,Everton,1.0,0.0,True
+2025-08-22 22:00:00,2,London Stadium,West Ham,Chelsea,1.0,5.0,True
+2025-08-23 14:30:00,2,Etihad Stadium,Man City,Spurs,0.0,2.0,True
+2025-08-23 17:00:00,2,Vitality Stadium,Bournemouth,Wolves,1.0,0.0,True
+2025-08-23 17:00:00,2,Gtech Community Stadium,Brentford,Aston Villa,1.0,0.0,True
+2025-08-23 17:00:00,2,Turf Moor,Burnley,Sunderland,2.0,0.0,True
+2025-08-23 19:30:00,2,Emirates Stadium,Arsenal,Leeds,5.0,0.0,True
+2025-08-24 16:00:00,2,Selhurst Park,Crystal Palace,Nott'm Forest,1.0,1.0,True
+2025-08-24 16:00:00,2,Hill Dickinson Stadium,Everton,Brighton,2.0,0.0,True
+2025-08-24 18:30:00,2,Craven Cottage,Fulham,Man Utd,1.0,1.0,True
+2025-08-25 22:00:00,2,St. James' Park,Newcastle,Liverpool,2.0,3.0,True
+2025-08-30 14:30:00,3,Stamford Bridge,Chelsea,Fulham,2.0,0.0,True
+2025-08-30 17:00:00,3,Old Trafford,Man Utd,Burnley,3.0,2.0,True
+2025-08-30 17:00:00,3,Stadium of Light,Sunderland,Brentford,2.0,1.0,True
+2025-08-30 17:00:00,3,Tottenham Hotspur Stadium,Spurs,Bournemouth,0.0,1.0,True
+2025-08-30 17:00:00,3,Molineux Stadium,Wolves,Everton,2.0,3.0,True
+2025-08-30 19:30:00,3,Elland Road,Leeds,Newcastle,0.0,0.0,True
+2025-08-31 16:00:00,3,American Express Stadium,Brighton,Man City,2.0,1.0,True
+2025-08-31 16:00:00,3,The City Ground,Nott'm Forest,West Ham,0.0,3.0,True
+2025-08-31 18:30:00,3,Anfield,Liverpool,Arsenal,1.0,0.0,True
+2025-08-31 21:00:00,3,Villa Park,Aston Villa,Crystal Palace,0.0,3.0,True
+2025-09-13 14:30:00,4,Emirates Stadium,Arsenal,Nott'm Forest,3.0,0.0,True
+2025-09-13 17:00:00,4,Selhurst Park,Crystal Palace,Sunderland,0.0,0.0,True
+2025-09-13 17:00:00,4,Hill Dickinson Stadium,Everton,Aston Villa,0.0,0.0,True
+2025-09-13 17:00:00,4,Craven Cottage,Fulham,Leeds,1.0,0.0,True
+2025-09-13 17:00:00,4,St. James' Park,Newcastle,Wolves,1.0,0.0,True
+2025-09-13 17:00:00,4,Vitality Stadium,Bournemouth,Brighton,2.0,1.0,True
+2025-09-13 19:30:00,4,London Stadium,West Ham,Spurs,0.0,3.0,True
+2025-09-13 22:00:00,4,Gtech Community Stadium,Brentford,Chelsea,2.0,2.0,True
+2025-09-14 16:00:00,4,Turf Moor,Burnley,Liverpool,0.0,1.0,True
+2025-09-14 18:30:00,4,Etihad Stadium,Man City,Man Utd,3.0,0.0,True
+2025-09-20 14:30:00,5,Anfield,Liverpool,Everton,2.0,1.0,True
+2025-09-20 17:00:00,5,Turf Moor,Burnley,Nott'm Forest,1.0,1.0,True
+2025-09-20 17:00:00,5,London Stadium,West Ham,Crystal Palace,1.0,2.0,True
+2025-09-20 17:00:00,5,Molineux Stadium,Wolves,Leeds,1.0,3.0,True
+2025-09-20 17:00:00,5,American Express Stadium,Brighton,Spurs,2.0,2.0,True
+2025-09-20 19:30:00,5,Old Trafford,Man Utd,Chelsea,2.0,1.0,True
+2025-09-20 22:00:00,5,Craven Cottage,Fulham,Brentford,3.0,1.0,True
+2025-09-21 16:00:00,5,Vitality Stadium,Bournemouth,Newcastle,0.0,0.0,True
+2025-09-21 16:00:00,5,Stadium of Light,Sunderland,Aston Villa,1.0,1.0,True
+2025-09-21 18:30:00,5,Emirates Stadium,Arsenal,Man City,1.0,1.0,True
+2025-09-27 14:30:00,6,Gtech Community Stadium,Brentford,Man Utd,3.0,1.0,True
+2025-09-27 17:00:00,6,Selhurst Park,Crystal Palace,Liverpool,2.0,1.0,True
+2025-09-27 17:00:00,6,Etihad Stadium,Man City,Burnley,5.0,1.0,True
+2025-09-27 17:00:00,6,Stamford Bridge,Chelsea,Brighton,1.0,3.0,True
+2025-09-27 17:00:00,6,Elland Road,Leeds,Bournemouth,2.0,2.0,True
+2025-09-27 19:30:00,6,The City Ground,Nott'm Forest,Sunderland,0.0,1.0,True
+2025-09-27 22:00:00,6,Tottenham Hotspur Stadium,Spurs,Wolves,1.0,1.0,True
+2025-09-28 16:00:00,6,Villa Park,Aston Villa,Fulham,3.0,1.0,True
+2025-09-28 18:30:00,6,St. James' Park,Newcastle,Arsenal,1.0,2.0,True
+2025-09-29 22:00:00,6,Hill Dickinson Stadium,Everton,West Ham,1.0,1.0,True
+2025-10-03 22:00:00,7,Vitality Stadium,Bournemouth,Fulham,3.0,1.0,True
+2025-10-04 14:30:00,7,Elland Road,Leeds,Spurs,1.0,2.0,True
+2025-10-04 17:00:00,7,Old Trafford,Man Utd,Sunderland,2.0,0.0,True
+2025-10-04 17:00:00,7,Emirates Stadium,Arsenal,West Ham,2.0,0.0,True
+2025-10-04 19:30:00,7,Stamford Bridge,Chelsea,Liverpool,2.0,1.0,True
+2025-10-05 16:00:00,7,Villa Park,Aston Villa,Burnley,2.0,1.0,True
+2025-10-05 16:00:00,7,Hill Dickinson Stadium,Everton,Crystal Palace,2.0,1.0,True
+2025-10-05 16:00:00,7,St. James' Park,Newcastle,Nott'm Forest,2.0,0.0,True
+2025-10-05 16:00:00,7,Molineux Stadium,Wolves,Brighton,1.0,1.0,True
+2025-10-05 18:30:00,7,Gtech Community Stadium,Brentford,Man City,0.0,1.0,True
+2025-10-18 14:30:00,8,The City Ground,Nott'm Forest,Chelsea,0.0,3.0,True
+2025-10-18 17:00:00,8,Selhurst Park,Crystal Palace,Bournemouth,3.0,3.0,True
+2025-10-18 17:00:00,8,Stadium of Light,Sunderland,Wolves,2.0,0.0,True
+2025-10-18 17:00:00,8,Etihad Stadium,Man City,Everton,2.0,0.0,True
+2025-10-18 17:00:00,8,American Express Stadium,Brighton,Newcastle,2.0,1.0,True
+2025-10-18 17:00:00,8,Turf Moor,Burnley,Leeds,2.0,0.0,True
+2025-10-18 19:30:00,8,Craven Cottage,Fulham,Arsenal,0.0,1.0,True
+2025-10-19 16:00:00,8,Tottenham Hotspur Stadium,Spurs,Aston Villa,1.0,2.0,True
+2025-10-19 18:30:00,8,Anfield,Liverpool,Man Utd,1.0,2.0,True
+2025-10-20 22:00:00,8,London Stadium,West Ham,Brentford,0.0,2.0,True
+2025-10-24 22:00:00,9,Elland Road,Leeds,West Ham,2.0,1.0,True
+2025-10-25 17:00:00,9,Stamford Bridge,Chelsea,Sunderland,1.0,2.0,True
+2025-10-25 17:00:00,9,St. James' Park,Newcastle,Fulham,2.0,1.0,True
+2025-10-25 19:30:00,9,Old Trafford,Man Utd,Brighton,4.0,2.0,True
+2025-10-25 22:00:00,9,Gtech Community Stadium,Brentford,Liverpool,3.0,2.0,True
+2025-10-26 17:00:00,9,Molineux Stadium,Wolves,Burnley,2.0,3.0,True
+2025-10-26 17:00:00,9,Emirates Stadium,Arsenal,Crystal Palace,1.0,0.0,True
+2025-10-26 17:00:00,9,Villa Park,Aston Villa,Man City,1.0,0.0,True
+2025-10-26 19:00:00,9,Vitality Stadium,Bournemouth,Nott'm Forest,2.0,0.0,True
+2025-10-26 19:30:00,9,Hill Dickinson Stadium,Everton,Spurs,0.0,3.0,True
+2025-11-01 17:00:00,10,American Express Stadium,Brighton,Leeds,3.0,0.0,True
+2025-11-01 17:00:00,10,Turf Moor,Burnley,Arsenal,0.0,2.0,True
+2025-11-01 17:00:00,10,Selhurst Park,Crystal Palace,Brentford,2.0,0.0,True
+2025-11-01 17:00:00,10,Craven Cottage,Fulham,Wolves,3.0,0.0,True
+2025-11-01 17:00:00,10,The City Ground,Nott'm Forest,Man Utd,2.0,2.0,True
+2025-11-01 19:30:00,10,Tottenham Hotspur Stadium,Spurs,Chelsea,0.0,1.0,True
+2025-11-01 22:00:00,10,Anfield,Liverpool,Aston Villa,2.0,0.0,True
+2025-11-02 16:00:00,10,London Stadium,West Ham,Newcastle,3.0,1.0,True
+2025-11-02 18:30:00,10,Etihad Stadium,Man City,Bournemouth,3.0,1.0,True
+2025-11-03 22:00:00,10,Stadium of Light,Sunderland,Everton,1.0,1.0,True
+2025-11-08 14:30:00,11,Tottenham Hotspur Stadium,Spurs,Man Utd,2.0,2.0,True
+2025-11-08 17:00:00,11,London Stadium,West Ham,Burnley,3.0,2.0,True
+2025-11-08 17:00:00,11,Hill Dickinson Stadium,Everton,Fulham,2.0,0.0,True
+2025-11-08 19:30:00,11,Stadium of Light,Sunderland,Arsenal,2.0,2.0,True
+2025-11-08 22:00:00,11,Stamford Bridge,Chelsea,Wolves,3.0,0.0,True
+2025-11-09 16:00:00,11,Villa Park,Aston Villa,Bournemouth,4.0,0.0,True
+2025-11-09 16:00:00,11,Gtech Community Stadium,Brentford,Newcastle,3.0,1.0,True
+2025-11-09 16:00:00,11,Selhurst Park,Crystal Palace,Brighton,0.0,0.0,True
+2025-11-09 16:00:00,11,The City Ground,Nott'm Forest,Leeds,3.0,1.0,True
+2025-11-09 18:30:00,11,Etihad Stadium,Man City,Liverpool,3.0,0.0,True
+2025-11-22 14:30:00,12,Turf Moor,Burnley,Chelsea,0.0,2.0,True
+2025-11-22 17:00:00,12,American Express Stadium,Brighton,Brentford,2.0,1.0,True
+2025-11-22 17:00:00,12,Craven Cottage,Fulham,Sunderland,1.0,0.0,True
+2025-11-22 17:00:00,12,Anfield,Liverpool,Nott'm Forest,0.0,3.0,True
+2025-11-22 17:00:00,12,Molineux Stadium,Wolves,Crystal Palace,0.0,2.0,True
+2025-11-22 17:00:00,12,Vitality Stadium,Bournemouth,West Ham,2.0,2.0,True
+2025-11-22 19:30:00,12,St. James' Park,Newcastle,Man City,2.0,1.0,True
+2025-11-23 16:00:00,12,Elland Road,Leeds,Aston Villa,1.0,2.0,True
+2025-11-23 18:30:00,12,Emirates Stadium,Arsenal,Spurs,4.0,1.0,True
+2025-11-24 22:00:00,12,Old Trafford,Man Utd,Everton,0.0,1.0,True
+2025-11-29 17:00:00,13,Stadium of Light,Sunderland,Bournemouth,3.0,2.0,True
+2025-11-29 17:00:00,13,Etihad Stadium,Man City,Leeds,3.0,2.0,True
+2025-11-29 17:00:00,13,Gtech Community Stadium,Brentford,Burnley,3.0,1.0,True
+2025-11-29 19:30:00,13,Hill Dickinson Stadium,Everton,Newcastle,1.0,4.0,True
+2025-11-29 22:00:00,13,Tottenham Hotspur Stadium,Spurs,Fulham,1.0,2.0,True
+2025-11-30 14:00:00,13,Selhurst Park,Crystal Palace,Man Utd,1.0,2.0,True
+2025-11-30 16:05:00,13,Villa Park,Aston Villa,Wolves,1.0,0.0,True
+2025-11-30 16:05:00,13,The City Ground,Nott'm Forest,Brighton,0.0,2.0,True
+2025-11-30 16:05:00,13,London Stadium,West Ham,Liverpool,0.0,2.0,True
+2025-11-30 18:30:00,13,Stamford Bridge,Chelsea,Arsenal,1.0,1.0,True
+2025-12-02 21:30:00,14,Vitality Stadium,Bournemouth,Everton,0.0,1.0,True
+2025-12-02 21:30:00,14,Craven Cottage,Fulham,Man City,4.0,5.0,True
+2025-12-02 22:15:00,14,St. James' Park,Newcastle,Spurs,2.0,2.0,True
+2025-12-03 21:30:00,14,American Express Stadium,Brighton,Aston Villa,3.0,4.0,True
+2025-12-03 21:30:00,14,Turf Moor,Burnley,Crystal Palace,0.0,1.0,True
+2025-12-03 21:30:00,14,Molineux Stadium,Wolves,Nott'm Forest,0.0,1.0,True
+2025-12-03 21:30:00,14,Emirates Stadium,Arsenal,Brentford,2.0,0.0,True
+2025-12-03 22:15:00,14,Elland Road,Leeds,Chelsea,3.0,1.0,True
+2025-12-03 22:15:00,14,Anfield,Liverpool,Sunderland,1.0,1.0,True
+2025-12-04 22:00:00,14,Old Trafford,Man Utd,West Ham,1.0,1.0,True
+2025-12-06 14:30:00,15,Villa Park,Aston Villa,Arsenal,2.0,1.0,True
+2025-12-06 17:00:00,15,Etihad Stadium,Man City,Sunderland,3.0,0.0,True
+2025-12-06 17:00:00,15,Tottenham Hotspur Stadium,Spurs,Brentford,2.0,0.0,True
+2025-12-06 17:00:00,15,St. James' Park,Newcastle,Burnley,2.0,1.0,True
+2025-12-06 17:00:00,15,Hill Dickinson Stadium,Everton,Nott'm Forest,3.0,0.0,True
+2025-12-06 17:00:00,15,Vitality Stadium,Bournemouth,Chelsea,0.0,0.0,True
+2025-12-06 19:30:00,15,Elland Road,Leeds,Liverpool,3.0,3.0,True
+2025-12-07 16:00:00,15,American Express Stadium,Brighton,West Ham,1.0,1.0,True
+2025-12-07 18:30:00,15,Craven Cottage,Fulham,Crystal Palace,1.0,2.0,True
+2025-12-08 22:00:00,15,Molineux Stadium,Wolves,Man Utd,1.0,4.0,True
+2025-12-13 17:00:00,16,Stamford Bridge,Chelsea,Everton,2.0,0.0,True
+2025-12-13 17:00:00,16,Anfield,Liverpool,Brighton,2.0,0.0,True
+2025-12-13 19:30:00,16,Turf Moor,Burnley,Fulham,2.0,3.0,True
+2025-12-13 22:00:00,16,Emirates Stadium,Arsenal,Wolves,2.0,1.0,True
+2025-12-14 16:00:00,16,London Stadium,West Ham,Aston Villa,2.0,3.0,True
+2025-12-14 16:00:00,16,Stadium of Light,Sunderland,Newcastle,1.0,0.0,True
+2025-12-14 16:00:00,16,Selhurst Park,Crystal Palace,Man City,0.0,3.0,True
+2025-12-14 16:00:00,16,The City Ground,Nott'm Forest,Spurs,3.0,0.0,True
+2025-12-14 18:30:00,16,Gtech Community Stadium,Brentford,Leeds,1.0,1.0,True
+2025-12-15 22:00:00,16,Old Trafford,Man Utd,Bournemouth,4.0,4.0,True
+2025-12-20 14:30:00,17,St. James' Park,Newcastle,Chelsea,2.0,2.0,True
+2025-12-20 17:00:00,17,Vitality Stadium,Bournemouth,Burnley,1.0,1.0,True
+2025-12-20 17:00:00,17,American Express Stadium,Brighton,Sunderland,0.0,0.0,True
+2025-12-20 17:00:00,17,Etihad Stadium,Man City,West Ham,3.0,0.0,True
+2025-12-20 17:00:00,17,Molineux Stadium,Wolves,Brentford,0.0,2.0,True
+2025-12-20 19:30:00,17,Tottenham Hotspur Stadium,Spurs,Liverpool,1.0,2.0,True
+2025-12-20 22:00:00,17,Elland Road,Leeds,Crystal Palace,4.0,1.0,True
+2025-12-20 22:00:00,17,Hill Dickinson Stadium,Everton,Arsenal,0.0,1.0,True
+2025-12-21 18:30:00,17,Villa Park,Aston Villa,Man Utd,2.0,1.0,True
+2025-12-22 22:00:00,17,Craven Cottage,Fulham,Nott'm Forest,1.0,0.0,True
+2025-12-26 22:00:00,18,Old Trafford,Man Utd,Newcastle,1.0,0.0,True
+2025-12-27 14:30:00,18,The City Ground,Nott'm Forest,Man City,1.0,2.0,True
+2025-12-27 17:00:00,18,Emirates Stadium,Arsenal,Brighton,2.0,1.0,True
+2025-12-27 17:00:00,18,Gtech Community Stadium,Brentford,Bournemouth,4.0,1.0,True
+2025-12-27 17:00:00,18,Turf Moor,Burnley,Everton,0.0,0.0,True
+2025-12-27 17:00:00,18,Anfield,Liverpool,Wolves,2.0,1.0,True
+2025-12-27 17:00:00,18,London Stadium,West Ham,Fulham,0.0,1.0,True
+2025-12-27 19:30:00,18,Stamford Bridge,Chelsea,Aston Villa,1.0,2.0,True
+2025-12-28 16:00:00,18,Stadium of Light,Sunderland,Leeds,1.0,1.0,True
+2025-12-28 18:30:00,18,Selhurst Park,Crystal Palace,Spurs,0.0,1.0,True
+2025-12-30 21:30:00,19,Stamford Bridge,Chelsea,Bournemouth,2.0,2.0,True
+2025-12-30 21:30:00,19,The City Ground,Nott'm Forest,Everton,0.0,2.0,True
+2025-12-30 21:30:00,19,London Stadium,West Ham,Brighton,2.0,2.0,True
+2025-12-30 21:30:00,19,Turf Moor,Burnley,Newcastle,1.0,3.0,True
+2025-12-30 22:15:00,19,Emirates Stadium,Arsenal,Aston Villa,4.0,1.0,True
+2025-12-30 22:15:00,19,Old Trafford,Man Utd,Wolves,1.0,1.0,True
+2026-01-01 19:30:00,19,Selhurst Park,Crystal Palace,Fulham,1.0,1.0,True
+2026-01-01 19:30:00,19,Anfield,Liverpool,Leeds,0.0,0.0,True
+2026-01-01 22:00:00,19,Gtech Community Stadium,Brentford,Spurs,0.0,0.0,True
+2026-01-01 22:00:00,19,Stadium of Light,Sunderland,Man City,0.0,0.0,True
+2026-01-03 14:30:00,20,Villa Park,Aston Villa,Nott'm Forest,3.0,1.0,True
+2026-01-03 17:00:00,20,American Express Stadium,Brighton,Burnley,2.0,0.0,True
+2026-01-03 17:00:00,20,Molineux Stadium,Wolves,West Ham,3.0,0.0,True
+2026-01-03 19:30:00,20,Vitality Stadium,Bournemouth,Arsenal,2.0,3.0,True
+2026-01-04 14:30:00,20,Elland Road,Leeds,Man Utd,1.0,1.0,True
+2026-01-04 17:00:00,20,Hill Dickinson Stadium,Everton,Brentford,2.0,4.0,True
+2026-01-04 17:00:00,20,St. James' Park,Newcastle,Crystal Palace,2.0,0.0,True
+2026-01-04 17:00:00,20,Tottenham Hotspur Stadium,Spurs,Sunderland,1.0,1.0,True
+2026-01-04 17:15:00,20,Craven Cottage,Fulham,Liverpool,2.0,2.0,True
+2026-01-04 19:30:00,20,Etihad Stadium,Man City,Chelsea,1.0,1.0,True
+2026-01-06 22:00:00,21,London Stadium,West Ham,Nott'm Forest,1.0,2.0,True
+2026-01-07 21:30:00,21,Etihad Stadium,Man City,Brighton,1.0,1.0,True
+2026-01-07 21:30:00,21,Craven Cottage,Fulham,Chelsea,2.0,1.0,True
+2026-01-07 21:30:00,21,Hill Dickinson Stadium,Everton,Wolves,1.0,1.0,True
+2026-01-07 21:30:00,21,Vitality Stadium,Bournemouth,Spurs,3.0,2.0,True
+2026-01-07 21:30:00,21,Gtech Community Stadium,Brentford,Sunderland,3.0,0.0,True
+2026-01-07 21:30:00,21,Selhurst Park,Crystal Palace,Aston Villa,0.0,0.0,True
+2026-01-07 22:15:00,21,Turf Moor,Burnley,Man Utd,2.0,2.0,True
+2026-01-07 22:15:00,21,St. James' Park,Newcastle,Leeds,4.0,3.0,True
+2026-01-08 22:00:00,21,Emirates Stadium,Arsenal,Liverpool,0.0,0.0,True
+2026-01-17 14:30:00,22,Old Trafford,Man Utd,Man City,2.0,0.0,True
+2026-01-17 17:00:00,22,Tottenham Hotspur Stadium,Spurs,West Ham,1.0,2.0,True
+2026-01-17 17:00:00,22,Anfield,Liverpool,Burnley,1.0,1.0,True
+2026-01-17 17:00:00,22,Stadium of Light,Sunderland,Crystal Palace,2.0,1.0,True
+2026-01-17 17:00:00,22,Stamford Bridge,Chelsea,Brentford,2.0,0.0,True
+2026-01-17 17:00:00,22,Elland Road,Leeds,Fulham,1.0,0.0,True
+2026-01-17 19:30:00,22,The City Ground,Nott'm Forest,Arsenal,0.0,0.0,True
+2026-01-18 16:00:00,22,Molineux Stadium,Wolves,Newcastle,0.0,0.0,True
+2026-01-18 18:30:00,22,Villa Park,Aston Villa,Everton,0.0,1.0,True
+2026-01-19 22:00:00,22,American Express Stadium,Brighton,Bournemouth,1.0,1.0,True
+2026-01-24 14:30:00,23,London Stadium,West Ham,Sunderland,3.0,1.0,True
+2026-01-24 17:00:00,23,Turf Moor,Burnley,Spurs,2.0,2.0,True
+2026-01-24 17:00:00,23,Craven Cottage,Fulham,Brighton,2.0,1.0,True
+2026-01-24 17:00:00,23,Etihad Stadium,Man City,Wolves,2.0,0.0,True
+2026-01-24 19:30:00,23,Vitality Stadium,Bournemouth,Liverpool,3.0,2.0,True
+2026-01-25 16:00:00,23,St. James' Park,Newcastle,Aston Villa,0.0,2.0,True
+2026-01-25 16:00:00,23,Gtech Community Stadium,Brentford,Nott'm Forest,0.0,2.0,True
+2026-01-25 16:00:00,23,Selhurst Park,Crystal Palace,Chelsea,1.0,3.0,True
+2026-01-25 18:30:00,23,Emirates Stadium,Arsenal,Man Utd,2.0,3.0,True
+2026-01-26 22:00:00,23,Hill Dickinson Stadium,Everton,Leeds,1.0,1.0,True
+2026-01-31 17:00:00,24,American Express Stadium,Brighton,Everton,1.0,1.0,True
+2026-01-31 17:00:00,24,Elland Road,Leeds,Arsenal,0.0,4.0,True
+2026-01-31 17:00:00,24,Molineux Stadium,Wolves,Bournemouth,0.0,2.0,True
+2026-01-31 19:30:00,24,Stamford Bridge,Chelsea,West Ham,3.0,2.0,True
+2026-01-31 22:00:00,24,Anfield,Liverpool,Newcastle,4.0,1.0,True
+2026-02-01 16:00:00,24,Old Trafford,Man Utd,Fulham,3.0,2.0,True
+2026-02-01 16:00:00,24,Villa Park,Aston Villa,Brentford,0.0,1.0,True
+2026-02-01 16:00:00,24,The City Ground,Nott'm Forest,Crystal Palace,1.0,1.0,True
+2026-02-01 18:30:00,24,Tottenham Hotspur Stadium,Spurs,Man City,2.0,2.0,True
+2026-02-02 22:00:00,24,Stadium of Light,Sunderland,Burnley,3.0,0.0,True
+2026-02-06 22:00:00,25,Elland Road,Leeds,Nott'm Forest,3.0,1.0,True
+2026-02-07 14:30:00,25,Old Trafford,Man Utd,Spurs,2.0,0.0,True
+2026-02-07 17:00:00,25,Emirates Stadium,Arsenal,Sunderland,3.0,0.0,True
+2026-02-07 17:00:00,25,Vitality Stadium,Bournemouth,Aston Villa,1.0,1.0,True
+2026-02-07 17:00:00,25,Turf Moor,Burnley,West Ham,0.0,2.0,True
+2026-02-07 17:00:00,25,Craven Cottage,Fulham,Everton,1.0,2.0,True
+2026-02-07 17:00:00,25,Molineux Stadium,Wolves,Chelsea,1.0,3.0,True
+2026-02-07 19:30:00,25,St. James' Park,Newcastle,Brentford,2.0,3.0,True
+2026-02-08 16:00:00,25,American Express Stadium,Brighton,Crystal Palace,0.0,1.0,True
+2026-02-08 18:30:00,25,Anfield,Liverpool,Man City,1.0,2.0,True
+2026-02-10 21:30:00,26,Stamford Bridge,Chelsea,Leeds,2.0,2.0,True
+2026-02-10 21:30:00,26,Hill Dickinson Stadium,Everton,Bournemouth,1.0,2.0,True
+2026-02-10 21:30:00,26,Tottenham Hotspur Stadium,Spurs,Newcastle,1.0,2.0,True
+2026-02-10 22:15:00,26,London Stadium,West Ham,Man Utd,1.0,1.0,True
+2026-02-11 21:30:00,26,Villa Park,Aston Villa,Brighton,1.0,0.0,True
+2026-02-11 21:30:00,26,Etihad Stadium,Man City,Fulham,3.0,0.0,True
+2026-02-11 21:30:00,26,The City Ground,Nott'm Forest,Wolves,0.0,0.0,True
+2026-02-11 21:40:00,26,Selhurst Park,Crystal Palace,Burnley,2.0,3.0,True
+2026-02-11 22:15:00,26,Stadium of Light,Sunderland,Liverpool,0.0,1.0,True
+2026-02-12 22:00:00,26,Gtech Community Stadium,Brentford,Arsenal,1.0,1.0,True
+2026-02-18 22:00:00,31,Molineux Stadium,Wolves,Arsenal,2.0,2.0,True
+2026-02-21 17:00:00,27,Stamford Bridge,Chelsea,Burnley,1.0,1.0,True
+2026-02-21 17:00:00,27,Villa Park,Aston Villa,Leeds,1.0,1.0,True
+2026-02-21 17:00:00,27,Gtech Community Stadium,Brentford,Brighton,0.0,2.0,True
+2026-02-21 19:30:00,27,London Stadium,West Ham,Bournemouth,0.0,0.0,True
+2026-02-21 22:00:00,27,Etihad Stadium,Man City,Newcastle,2.0,1.0,True
+2026-02-22 16:00:00,27,Selhurst Park,Crystal Palace,Wolves,1.0,0.0,True
+2026-02-22 16:00:00,27,The City Ground,Nott'm Forest,Liverpool,0.0,1.0,True
+2026-02-22 16:00:00,27,Stadium of Light,Sunderland,Fulham,1.0,3.0,True
+2026-02-22 18:30:00,27,Tottenham Hotspur Stadium,Spurs,Arsenal,1.0,4.0,True
+2026-02-23 22:00:00,27,Hill Dickinson Stadium,Everton,Man Utd,0.0,1.0,True
+2026-02-27 22:00:00,28,Molineux Stadium,Wolves,Aston Villa,2.0,0.0,True
+2026-02-28 14:30:00,28,Vitality Stadium,Bournemouth,Sunderland,1.0,1.0,True
+2026-02-28 17:00:00,28,St. James' Park,Newcastle,Everton,2.0,3.0,True
+2026-02-28 17:00:00,28,Anfield,Liverpool,West Ham,5.0,2.0,True
+2026-02-28 17:00:00,28,Turf Moor,Burnley,Brentford,3.0,4.0,True
+2026-02-28 19:30:00,28,Elland Road,Leeds,Man City,0.0,1.0,True
+2026-03-01 16:00:00,28,American Express Stadium,Brighton,Nott'm Forest,2.0,1.0,True
+2026-03-01 16:00:00,28,Craven Cottage,Fulham,Spurs,2.0,1.0,True
+2026-03-01 16:00:00,28,Old Trafford,Man Utd,Crystal Palace,2.0,1.0,True
+2026-03-01 18:30:00,28,Emirates Stadium,Arsenal,Chelsea,2.0,1.0,True
+2026-03-03 21:30:00,29,Vitality Stadium,Bournemouth,Brentford,0.0,0.0,True
+2026-03-03 21:30:00,29,Hill Dickinson Stadium,Everton,Burnley,2.0,0.0,True
+2026-03-03 21:30:00,29,Elland Road,Leeds,Sunderland,0.0,1.0,True
+2026-03-03 22:15:00,29,Molineux Stadium,Wolves,Liverpool,2.0,1.0,True
+2026-03-04 21:30:00,29,Etihad Stadium,Man City,Nott'm Forest,2.0,2.0,True
+2026-03-04 21:30:00,29,American Express Stadium,Brighton,Arsenal,0.0,1.0,True
+2026-03-04 21:30:00,29,Craven Cottage,Fulham,West Ham,0.0,1.0,True
+2026-03-04 21:30:00,29,Villa Park,Aston Villa,Chelsea,1.0,4.0,True
+2026-03-04 22:15:00,29,St. James' Park,Newcastle,Man Utd,2.0,1.0,True
+2026-03-05 22:00:00,29,Tottenham Hotspur Stadium,Spurs,Crystal Palace,1.0,3.0,True
+2026-03-14 17:00:00,30,Turf Moor,Burnley,Bournemouth,0.0,0.0,True
+2026-03-14 17:00:00,30,Stadium of Light,Sunderland,Brighton,0.0,1.0,True
+2026-03-14 19:30:00,30,Emirates Stadium,Arsenal,Everton,2.0,0.0,True
+2026-03-14 19:30:00,30,Stamford Bridge,Chelsea,Newcastle,0.0,1.0,True
+2026-03-14 22:00:00,30,London Stadium,West Ham,Man City,1.0,1.0,True
+2026-03-15 16:00:00,30,The City Ground,Nott'm Forest,Fulham,0.0,0.0,True
+2026-03-15 16:00:00,30,Selhurst Park,Crystal Palace,Leeds,0.0,0.0,True
+2026-03-15 16:00:00,30,Old Trafford,Man Utd,Aston Villa,3.0,1.0,True
+2026-03-15 18:30:00,30,Anfield,Liverpool,Spurs,1.0,1.0,True
+2026-03-16 22:00:00,30,Gtech Community Stadium,Brentford,Wolves,2.0,2.0,True
+2026-03-20 22:00:00,31,Vitality Stadium,Bournemouth,Man Utd,2.0,2.0,True
+2026-03-21 14:45:00,31,American Express Stadium,Brighton,Liverpool,2.0,1.0,True
+2026-03-21 17:00:00,31,Craven Cottage,Fulham,Burnley,3.0,1.0,True
+2026-03-21 19:30:00,31,Hill Dickinson Stadium,Everton,Chelsea,3.0,0.0,True
+2026-03-21 22:00:00,31,Elland Road,Leeds,Brentford,0.0,0.0,True
+2026-03-22 14:00:00,31,St. James' Park,Newcastle,Sunderland,1.0,2.0,True
+2026-03-22 16:15:00,31,Tottenham Hotspur Stadium,Spurs,Nott'm Forest,0.0,3.0,True
+2026-03-22 16:15:00,31,Villa Park,Aston Villa,West Ham,2.0,0.0,True
+2026-04-10 21:00:00,32,London Stadium,West Ham,Wolves,4.0,0.0,True
+2026-04-11 13:30:00,32,Emirates Stadium,Arsenal,Bournemouth,1.0,2.0,True
+2026-04-11 16:00:00,32,Gtech Community Stadium,Brentford,Everton,2.0,2.0,True
+2026-04-11 16:00:00,32,Turf Moor,Burnley,Brighton,0.0,2.0,True
+2026-04-11 18:30:00,32,Anfield,Liverpool,Fulham,2.0,0.0,True
+2026-04-12 15:00:00,32,Stadium of Light,Sunderland,Spurs,1.0,0.0,True
+2026-04-12 15:00:00,32,Selhurst Park,Crystal Palace,Newcastle,2.0,1.0,True
+2026-04-12 15:00:00,32,The City Ground,Nott'm Forest,Aston Villa,1.0,1.0,True
+2026-04-12 17:30:00,32,Stamford Bridge,Chelsea,Man City,0.0,3.0,True
+2026-04-13 21:00:00,32,Old Trafford,Man Utd,Leeds,1.0,2.0,True
+2026-04-18 13:30:00,33,Gtech Community Stadium,Brentford,Fulham,0.0,0.0,True
+2026-04-18 16:00:00,33,Elland Road,Leeds,Wolves,3.0,0.0,True
+2026-04-18 16:00:00,33,St. James' Park,Newcastle,Bournemouth,1.0,2.0,True
+2026-04-18 18:30:00,33,Tottenham Hotspur Stadium,Spurs,Brighton,2.0,2.0,True
+2026-04-18 21:00:00,33,Stamford Bridge,Chelsea,Man Utd,0.0,1.0,True
+2026-04-19 15:00:00,33,The City Ground,Nott'm Forest,Burnley,4.0,1.0,True
+2026-04-19 15:00:00,33,Villa Park,Aston Villa,Sunderland,4.0,3.0,True
+2026-04-19 15:00:00,33,Hill Dickinson Stadium,Everton,Liverpool,1.0,2.0,True
+2026-04-19 17:30:00,33,Etihad Stadium,Man City,Arsenal,2.0,1.0,True
+2026-04-20 21:00:00,33,Selhurst Park,Crystal Palace,West Ham,0.0,0.0,True
+2026-04-21 21:00:00,34,American Express Stadium,Brighton,Chelsea,3.0,0.0,True
+2026-04-22 21:00:00,34,Turf Moor,Burnley,Man City,0.0,1.0,True
+2026-04-22 21:00:00,34,Vitality Stadium,Bournemouth,Leeds,2.0,2.0,True
+2026-04-24 22:00:00,34,Stadium of Light,Sunderland,Nott'm Forest,0.0,5.0,True
+2026-04-25 14:30:00,34,Craven Cottage,Fulham,Aston Villa,1.0,0.0,True
+2026-04-25 17:00:00,34,Anfield,Liverpool,Crystal Palace,3.0,1.0,True
+2026-04-25 17:00:00,34,London Stadium,West Ham,Everton,2.0,1.0,True
+2026-04-25 17:00:00,34,Molineux Stadium,Wolves,Spurs,0.0,1.0,True
+2026-04-25 19:30:00,34,Emirates Stadium,Arsenal,Newcastle,1.0,0.0,True
+2026-04-27 22:00:00,34,Old Trafford,Man Utd,Brentford,2.0,1.0,True
+2026-05-01 22:00:00,35,Elland Road,Leeds,Burnley,3.0,1.0,True
+2026-05-02 17:00:00,35,Gtech Community Stadium,Brentford,West Ham,3.0,0.0,True
+2026-05-02 17:00:00,35,St. James' Park,Newcastle,Brighton,3.0,1.0,True
+2026-05-02 17:00:00,35,Molineux Stadium,Wolves,Sunderland,1.0,1.0,True
+2026-05-02 19:30:00,35,Emirates Stadium,Arsenal,Fulham,3.0,0.0,True
+2026-05-03 16:00:00,35,Vitality Stadium,Bournemouth,Crystal Palace,3.0,0.0,True
+2026-05-03 17:30:00,35,Old Trafford,Man Utd,Liverpool,3.0,2.0,True
+2026-05-03 21:00:00,35,Villa Park,Aston Villa,Spurs,1.0,2.0,True
+2026-05-04 17:00:00,35,Stamford Bridge,Chelsea,Nott'm Forest,1.0,3.0,True
+2026-05-04 22:00:00,35,Hill Dickinson Stadium,Everton,Man City,3.0,3.0,True
+2026-05-09 14:30:00,36,Anfield,Liverpool,Chelsea,1.0,1.0,True
+2026-05-09 17:00:00,36,Craven Cottage,Fulham,Bournemouth,0.0,1.0,True
+2026-05-09 17:00:00,36,Stadium of Light,Sunderland,Man Utd,0.0,0.0,True
+2026-05-09 17:00:00,36,American Express Stadium,Brighton,Wolves,3.0,0.0,True
+2026-05-09 19:30:00,36,Etihad Stadium,Man City,Brentford,3.0,0.0,True
+2026-05-10 16:00:00,36,The City Ground,Nott'm Forest,Newcastle,1.0,1.0,True
+2026-05-10 16:00:00,36,Turf Moor,Burnley,Aston Villa,2.0,2.0,True
+2026-05-10 16:00:00,36,Selhurst Park,Crystal Palace,Everton,2.0,2.0,True
+2026-05-10 18:30:00,36,London Stadium,West Ham,Arsenal,0.0,1.0,True
+2026-05-11 22:00:00,36,Tottenham Hotspur Stadium,Spurs,Leeds,1.0,1.0,True
+2026-05-13 22:00:00,31,Etihad Stadium,Man City,Crystal Palace,3.0,0.0,True
+2026-05-15 22:00:00,37,Villa Park,Aston Villa,Liverpool,4.0,2.0,True
+2026-05-17 14:30:00,37,Old Trafford,Man Utd,Nott'm Forest,3.0,2.0,True
+2026-05-17 17:00:00,37,Gtech Community Stadium,Brentford,Crystal Palace,2.0,2.0,True
+2026-05-17 17:00:00,37,Hill Dickinson Stadium,Everton,Sunderland,1.0,3.0,True
+2026-05-17 17:00:00,37,Elland Road,Leeds,Brighton,1.0,0.0,True
+2026-05-17 17:00:00,37,Molineux Stadium,Wolves,Fulham,1.0,1.0,True
+2026-05-17 19:30:00,37,St. James' Park,Newcastle,West Ham,3.0,1.0,True
+2026-05-18 22:00:00,37,Emirates Stadium,Arsenal,Burnley,1.0,0.0,True
+2026-05-19 21:30:00,37,Vitality Stadium,Bournemouth,Man City,1.0,1.0,True
+2026-05-19 22:15:00,37,Stamford Bridge,Chelsea,Spurs,2.0,1.0,True
+2026-05-24 18:00:00,38,Stadium of Light,Sunderland,Chelsea,2.0,1.0,True
+2026-05-24 18:00:00,38,The City Ground,Nott'm Forest,Bournemouth,1.0,1.0,True
+2026-05-24 18:00:00,38,Etihad Stadium,Man City,Aston Villa,1.0,2.0,True
+2026-05-24 18:00:00,38,Anfield,Liverpool,Brentford,1.0,1.0,True
+2026-05-24 18:00:00,38,London Stadium,West Ham,Leeds,3.0,0.0,True
+2026-05-24 18:00:00,38,Selhurst Park,Crystal Palace,Arsenal,1.0,2.0,True
+2026-05-24 18:00:00,38,Turf Moor,Burnley,Wolves,1.0,1.0,True
+2026-05-24 18:00:00,38,American Express Stadium,Brighton,Man Utd,0.0,3.0,True
+2026-05-24 18:00:00,38,Craven Cottage,Fulham,Newcastle,2.0,0.0,True
+2026-05-24 18:00:00,38,Tottenham Hotspur Stadium,Spurs,Everton,1.0,0.0,True
+2026-08-21 22:00:00,1,Emirates Stadium,Arsenal,Coventry,3.0,0.0,True
+2026-08-22 14:30:00,1,MKM Stadium,Hull,Man Utd,2.0,0.0,True
+2026-08-22 17:00:00,1,Hill Dickinson Stadium,Everton,Crystal Palace,2.0,0.0,True
+2026-08-22 17:00:00,1,Portman Road,Ipswich,Sunderland,2.0,1.0,True
+2026-08-22 17:00:00,1,The City Ground,Nott'm Forest,Leeds,0.0,1.0,True
+2026-08-22 19:30:00,1,Gtech Community Stadium,Brentford,Spurs,3.0,0.0,True
+2026-08-23 16:00:00,1,American Express Stadium,Brighton,Aston Villa,4.0,0.0,True
+2026-08-23 16:00:00,1,Etihad Stadium,Man City,Bournemouth,2.0,1.0,True
+2026-08-23 18:30:00,1,St. James' Park,Newcastle,Liverpool,2.0,2.0,True
+2026-08-24 22:00:00,1,Craven Cottage,Fulham,Chelsea,2.0,3.0,True
+2026-08-28 22:00:00,2,Selhurst Park,Crystal Palace,Man City,1.0,4.0,True
+2026-08-29 14:30:00,2,Anfield,Liverpool,Nott'm Forest,2.0,2.0,True
+2026-08-29 17:00:00,2,Coventry Building Society Arena,Coventry,Hull,0.0,1.0,True
+2026-08-29 17:00:00,2,Vitality Stadium,Bournemouth,Everton,1.0,1.0,True
+2026-08-29 19:30:00,2,Tottenham Hotspur Stadium,Spurs,Newcastle,0.0,2.0,True
+2026-08-30 16:00:00,2,Stamford Bridge,Chelsea,Brighton,4.0,3.0,True
+2026-08-30 16:00:00,2,Elland Road,Leeds,Brentford,1.0,1.0,True
+2026-08-30 16:00:00,2,Stadium of Light,Sunderland,Fulham,1.0,0.0,True
+2026-08-30 18:30:00,2,Old Trafford,Man Utd,Ipswich,5.0,2.0,True
+2026-08-31 22:00:00,2,Villa Park,Aston Villa,Arsenal,0.0,1.0,True
+2026-09-04 22:00:00,3,Portman Road,Ipswich,Liverpool,0.0,2.0,True
+2026-09-05 14:30:00,3,St. James' Park,Newcastle,Bournemouth,2.0,2.0,True
+2026-09-05 17:00:00,3,The City Ground,Nott'm Forest,Spurs,0.0,0.0,True
+2026-09-05 17:00:00,3,Etihad Stadium,Man City,Coventry,1.0,0.0,True
+2026-09-05 17:00:00,3,American Express Stadium,Brighton,Leeds,1.0,1.0,True
+2026-09-05 17:00:00,3,Gtech Community Stadium,Brentford,Sunderland,1.0,1.0,True
+2026-09-05 17:00:00,3,Craven Cottage,Fulham,Crystal Palace,2.0,3.0,True
+2026-09-05 19:30:00,3,MKM Stadium,Hull,Aston Villa,0.0,0.0,True
+2026-09-06 16:00:00,3,Hill Dickinson Stadium,Everton,Man Utd,2.0,2.0,True
+2026-09-06 18:30:00,3,Emirates Stadium,Arsenal,Chelsea,2.0,1.0,True
+2026-09-12 17:00:00,4,Anfield,Liverpool,Fulham,0.0,0.0,True
+2026-09-12 17:00:00,4,Vitality Stadium,Bournemouth,Brentford,2.0,2.0,True
+2026-09-12 17:00:00,4,Villa Park,Aston Villa,Nott'm Forest,1.0,2.0,True
+2026-09-12 17:00:00,4,Stamford Bridge,Chelsea,Hull,2.0,2.0,True
+2026-09-12 17:00:00,4,Selhurst Park,Crystal Palace,Ipswich,2.0,3.0,True
+2026-09-12 19:30:00,4,Tottenham Hotspur Stadium,Spurs,Everton,0.0,0.0,True
+2026-09-12 22:00:00,4,Stadium of Light,Sunderland,Arsenal,0.0,2.0,True
+2026-09-13 16:00:00,4,Coventry Building Society Arena,Coventry,Brighton,0.0,5.0,True
+2026-09-13 18:30:00,4,Old Trafford,Man Utd,Man City,0.0,1.0,True
+2026-09-14 22:00:00,4,Elland Road,Leeds,Newcastle,4.0,1.0,True
+2026-09-18 22:00:00,5,Gtech Community Stadium,Brentford,Chelsea,3.0,0.0,True
+2026-09-19 14:30:00,5,Tottenham Hotspur Stadium,Spurs,Aston Villa,2.0,3.0,True
+2026-09-19 17:00:00,5,American Express Stadium,Brighton,Arsenal,3.0,0.0,True
+2026-09-19 17:00:00,5,Hill Dickinson Stadium,Everton,Ipswich,1.0,0.0,True
+2026-09-19 17:00:00,5,St. James' Park,Newcastle,Hull,2.0,1.0,True
+2026-09-19 19:30:00,5,The City Ground,Nott'm Forest,Coventry,0.0,1.0,True
+2026-09-20 16:00:00,5,Elland Road,Leeds,Crystal Palace,0.0,0.0,True
+2026-09-20 16:00:00,5,Etihad Stadium,Man City,Sunderland,5.0,3.0,True
+2026-09-20 16:00:00,5,Vitality Stadium,Bournemouth,Liverpool,0.0,1.0,True
+2026-09-20 18:30:00,5,Craven Cottage,Fulham,Man Utd,1.0,1.0,True
+2026-10-10 14:30:00,6,Emirates Stadium,Arsenal,Leeds,2.0,1.0,True
+2026-10-10 17:00:00,6,Villa Park,Aston Villa,Brentford,2.0,2.0,True
+2026-10-10 17:00:00,6,Stamford Bridge,Chelsea,Bournemouth,5.0,1.0,True
+2026-10-10 17:00:00,6,Portman Road,Ipswich,Fulham,2.0,1.0,True
+2026-10-10 17:00:00,6,Stadium of Light,Sunderland,Brighton,0.0,2.0,True
+2026-10-10 19:30:00,6,Old Trafford,Man Utd,Spurs,1.0,1.0,True
+2026-10-11 16:00:00,6,Selhurst Park,Crystal Palace,Nott'm Forest,3.0,1.0,True
+2026-10-11 16:00:00,6,MKM Stadium,Hull,Everton,2.0,2.0,True
+2026-10-11 18:30:00,6,Anfield,Liverpool,Man City,0.0,3.0,True
+2026-10-12 22:00:00,6,Coventry Building Society Arena,Coventry,Newcastle,4.0,1.0,True
+2026-10-17 14:30:00,7,Hill Dickinson Stadium,Everton,Chelsea,0.0,2.0,True
+2026-10-17 17:00:00,7,Gtech Community Stadium,Brentford,Liverpool,1.0,2.0,True
+2026-10-17 17:00:00,7,Craven Cottage,Fulham,Hull,1.0,0.0,True
+2026-10-17 17:00:00,7,Etihad Stadium,Man City,Ipswich,3.0,2.0,True
+2026-10-17 19:30:00,7,St. James' Park,Newcastle,Aston Villa,0.0,1.0,True
+2026-10-18 16:00:00,7,Vitality Stadium,Bournemouth,Sunderland,2.0,0.0,True
+2026-10-18 16:00:00,7,American Express Stadium,Brighton,Crystal Palace,5.0,0.0,True
+2026-10-18 16:00:00,7,Elland Road,Leeds,Man Utd,1.0,1.0,True
+2026-10-18 18:30:00,7,The City Ground,Nott'm Forest,Arsenal,0.0,1.0,True
+2026-10-19 22:00:00,7,Tottenham Hotspur Stadium,Spurs,Coventry,3.0,1.0,True
+2026-10-23 22:00:00,8,Portman Road,Ipswich,Nott'm Forest,1.0,1.0,True
+2026-10-24 14:30:00,8,Villa Park,Aston Villa,Man City,2.0,1.0,True
+2026-10-24 17:00:00,8,Coventry Building Society Arena,Coventry,Fulham,0.0,1.0,True
+2026-10-24 17:00:00,8,Emirates Stadium,Arsenal,Everton,2.0,0.0,True
+2026-10-24 19:30:00,8,Stamford Bridge,Chelsea,Spurs,0.0,2.0,True
+2026-10-25 17:00:00,8,Selhurst Park,Crystal Palace,Newcastle,0.0,2.0,True
+2026-10-25 17:00:00,8,MKM Stadium,Hull,Brentford,1.0,1.0,True
+2026-10-25 17:00:00,8,Anfield,Liverpool,Brighton,2.0,0.0,True
+2026-10-25 17:00:00,8,Old Trafford,Man Utd,Bournemouth,0.0,3.0,True
+2026-10-25 19:30:00,8,Stadium of Light,Sunderland,Leeds,0.0,0.0,True
+2026-10-31 14:30:00,9,Stamford Bridge,Chelsea,Man Utd,2.0,0.0,True
+2026-10-31 17:00:00,9,Etihad Stadium,Man City,Brighton,0.0,1.0,True
+2026-10-31 17:00:00,9,Coventry Building Society Arena,Coventry,Sunderland,3.0,1.0,True
+2026-10-31 17:00:00,9,MKM Stadium,Hull,Ipswich,2.0,2.0,True
+2026-10-31 17:00:00,9,Vitality Stadium,Bournemouth,Leeds,2.0,0.0,True
+2026-10-31 17:00:00,9,Gtech Community Stadium,Brentford,Nott'm Forest,2.0,0.0,True
+2026-10-31 19:30:00,9,Tottenham Hotspur Stadium,Spurs,Crystal Palace,2.0,0.0,True
+2026-10-31 22:00:00,9,Villa Park,Aston Villa,Fulham,1.0,1.0,True
+2026-11-01 18:30:00,9,Anfield,Liverpool,Arsenal,0.0,1.0,True
+2026-11-02 22:00:00,9,St. James' Park,Newcastle,Everton,0.0,1.0,True
+2026-11-06 22:00:00,10,Hill Dickinson Stadium,Everton,Coventry,3.0,1.0,True
+2026-11-07 14:30:00,10,Elland Road,Leeds,Spurs,1.0,0.0,True
+2026-11-07 17:00:00,10,Craven Cottage,Fulham,Newcastle,1.0,1.0,True
+2026-11-07 17:00:00,10,Emirates Stadium,Arsenal,Hull,1.0,0.0,True
+2026-11-07 19:30:00,10,The City Ground,Nott'm Forest,Man City,3.0,1.0,True
+2026-11-08 16:00:00,10,Stadium of Light,Sunderland,Chelsea,1.0,0.0,True
+2026-11-08 16:00:00,10,Portman Road,Ipswich,Bournemouth,1.0,2.0,True
+2026-11-08 16:00:00,10,Selhurst Park,Crystal Palace,Liverpool,1.0,3.0,True
+2026-11-08 16:00:00,10,American Express Stadium,Brighton,Brentford,2.0,0.0,True
+2026-11-08 18:30:00,10,Old Trafford,Man Utd,Aston Villa,4.0,4.0,True
+2026-11-21 14:30:00,11,Etihad Stadium,Man City,Fulham,1.0,1.0,True
+2026-11-21 17:00:00,11,Vitality Stadium,Bournemouth,Nott'm Forest,2.0,0.0,True
+2026-11-21 17:00:00,11,Villa Park,Aston Villa,Sunderland,0.0,0.0,True
+2026-11-21 17:00:00,11,Stamford Bridge,Chelsea,Leeds,1.0,4.0,True
+2026-11-21 17:00:00,11,Coventry Building Society Arena,Coventry,Crystal Palace,3.0,2.0,True
+2026-11-21 17:00:00,11,Tottenham Hotspur Stadium,Spurs,Ipswich,2.0,0.0,True
+2026-11-21 19:30:00,11,St. James' Park,Newcastle,Arsenal,2.0,2.0,True
+2026-11-22 16:00:00,11,MKM Stadium,Hull,Brighton,2.0,0.0,True
+2026-11-22 18:30:00,11,Anfield,Liverpool,Man Utd,4.0,0.0,True
+2026-11-23 22:00:00,11,Gtech Community Stadium,Brentford,Everton,4.0,0.0,True
+2026-11-27 22:00:00,12,The City Ground,Nott'm Forest,Chelsea,3.0,2.0,True
+2026-11-28 17:00:00,12,Elland Road,Leeds,Coventry,3.0,0.0,True
+2026-11-28 17:00:00,12,Old Trafford,Man Utd,Brentford,0.0,4.0,True
+2026-11-28 19:30:00,12,Portman Road,Ipswich,Aston Villa,2.0,2.0,True
+2026-11-29 14:00:00,12,Hill Dickinson Stadium,Everton,Liverpool,1.0,1.0,True
+2026-11-29 16:05:00,12,American Express Stadium,Brighton,Newcastle,0.0,1.0,True
+2026-11-29 16:05:00,12,Selhurst Park,Crystal Palace,Hull,2.0,3.0,True
+2026-11-29 16:05:00,12,Craven Cottage,Fulham,Bournemouth,1.0,2.0,True
+2026-11-29 16:05:00,12,Stadium of Light,Sunderland,Spurs,0.0,2.0,True
+2026-11-29 18:30:00,12,Emirates Stadium,Arsenal,Man City,2.0,2.0,True
+2026-12-01 22:00:00,13,Coventry Building Society Arena,Coventry,Ipswich,2.0,0.0,True
+2026-12-02 21:30:00,13,Etihad Stadium,Man City,Leeds,2.0,0.0,True
+2026-12-02 21:30:00,13,Anfield,Liverpool,Sunderland,2.0,1.0,True
+2026-12-02 21:30:00,13,Stamford Bridge,Chelsea,Crystal Palace,2.0,1.0,True
+2026-12-02 21:30:00,13,MKM Stadium,Hull,Nott'm Forest,1.0,1.0,True
+2026-12-02 22:15:00,13,Vitality Stadium,Bournemouth,Brighton,0.0,0.0,True
+2026-12-02 22:15:00,13,Villa Park,Aston Villa,Everton,2.0,1.0,True
+2026-12-02 22:15:00,13,Gtech Community Stadium,Brentford,Arsenal,1.0,1.0,True
+2026-12-02 22:15:00,13,St. James' Park,Newcastle,Man Utd,2.0,1.0,True
+2026-12-03 22:00:00,13,Tottenham Hotspur Stadium,Spurs,Fulham,1.0,1.0,True
+2026-12-05 14:30:00,14,Stamford Bridge,Chelsea,Liverpool,3.0,0.0,True
+2026-12-05 17:00:00,14,Elland Road,Leeds,Ipswich,2.0,1.0,True
+2026-12-05 17:00:00,14,Vitality Stadium,Bournemouth,Hull,0.0,2.0,True
+2026-12-05 17:00:00,14,Villa Park,Aston Villa,Crystal Palace,3.0,3.0,True
+2026-12-05 18:35:00,14,Old Trafford,Man Utd,Coventry,3.0,1.0,True
+2026-12-05 19:30:00,14,The City Ground,Nott'm Forest,Brighton,0.0,0.0,True
+2026-12-05 22:00:00,14,Gtech Community Stadium,Brentford,Man City,1.0,1.0,True
+2026-12-06 16:00:00,14,Hill Dickinson Stadium,Everton,Fulham,2.0,2.0,True
+2026-12-06 16:00:00,14,St. James' Park,Newcastle,Sunderland,0.0,1.0,True
+2026-12-06 18:30:00,14,Tottenham Hotspur Stadium,Spurs,Arsenal,1.0,1.0,True
+2026-12-12 17:00:00,15,Craven Cottage,Fulham,Brentford,,,False
+2026-12-12 17:00:00,15,Portman Road,Ipswich,Newcastle,,,False
+2026-12-12 17:00:00,15,Anfield,Liverpool,Leeds,,,False
+2026-12-12 19:30:00,15,Etihad Stadium,Man City,Chelsea,,,False
+2026-12-13 16:00:00,15,Stadium of Light,Sunderland,Nott'm Forest,,,False
+2026-12-13 16:00:00,15,Emirates Stadium,Arsenal,Bournemouth,,,False
+2026-12-13 16:00:00,15,American Express Stadium,Brighton,Everton,,,False
+2026-12-13 18:30:00,15,Coventry Building Society Arena,Coventry,Aston Villa,,,False
+2026-12-13 21:00:00,15,Selhurst Park,Crystal Palace,Man Utd,,,False
+2026-12-14 22:00:00,15,MKM Stadium,Hull,Spurs,,,False
+2026-12-19 14:30:00,16,Gtech Community Stadium,Brentford,Newcastle,,,False
+2026-12-19 17:00:00,16,Vitality Stadium,Bournemouth,Coventry,,,False
+2026-12-19 17:00:00,16,Elland Road,Leeds,Fulham,,,False
+2026-12-19 17:00:00,16,Etihad Stadium,Man City,Hull,,,False
+2026-12-19 19:30:00,16,Anfield,Liverpool,Spurs,,,False
+2026-12-20 16:00:00,16,Stadium of Light,Sunderland,Crystal Palace,,,False
+2026-12-20 16:00:00,16,The City Ground,Nott'm Forest,Everton,,,False
+2026-12-20 16:00:00,16,American Express Stadium,Brighton,Ipswich,,,False
+2026-12-20 18:30:00,16,Emirates Stadium,Arsenal,Man Utd,,,False
+2026-12-21 22:00:00,16,Stamford Bridge,Chelsea,Aston Villa,,,False
+2026-12-26 14:30:00,17,Villa Park,Aston Villa,Leeds,,,False
+2026-12-26 17:00:00,17,Hill Dickinson Stadium,Everton,Sunderland,,,False
+2026-12-26 17:00:00,17,Craven Cottage,Fulham,Brighton,,,False
+2026-12-26 17:00:00,17,Portman Road,Ipswich,Brentford,,,False
+2026-12-26 17:00:00,17,Tottenham Hotspur Stadium,Spurs,Bournemouth,,,False
+2026-12-26 19:30:00,17,MKM Stadium,Hull,Liverpool,,,False
+2026-12-26 22:00:00,17,St. James' Park,Newcastle,Man City,,,False
+2026-12-27 16:00:00,17,Coventry Building Society Arena,Coventry,Chelsea,,,False
+2026-12-27 18:30:00,17,Old Trafford,Man Utd,Nott'm Forest,,,False
+2026-12-27 21:00:00,17,Selhurst Park,Crystal Palace,Arsenal,,,False
+2026-12-29 21:30:00,18,MKM Stadium,Hull,Leeds,,,False
+2026-12-29 21:30:00,18,Tottenham Hotspur Stadium,Spurs,Brighton,,,False
+2026-12-29 22:15:00,18,Hill Dickinson Stadium,Everton,Man City,,,False
+2026-12-30 21:30:00,18,Coventry Building Society Arena,Coventry,Brentford,,,False
+2026-12-30 21:30:00,18,Selhurst Park,Crystal Palace,Bournemouth,,,False
+2026-12-30 21:30:00,18,Craven Cottage,Fulham,Arsenal,,,False
+2026-12-30 21:30:00,18,Old Trafford,Man Utd,Sunderland,,,False
+2026-12-30 21:30:00,18,St. James' Park,Newcastle,Nott'm Forest,,,False
+2026-12-30 22:15:00,18,Portman Road,Ipswich,Chelsea,,,False
+2026-12-30 22:15:00,18,Villa Park,Aston Villa,Liverpool,,,False
+2027-01-01 22:00:00,19,Elland Road,Leeds,Everton,,,False
+2027-01-02 14:30:00,19,American Express Stadium,Brighton,Man Utd,,,False
+2027-01-02 17:00:00,19,Emirates Stadium,Arsenal,Ipswich,,,False
+2027-01-02 17:00:00,19,Gtech Community Stadium,Brentford,Crystal Palace,,,False
+2027-01-02 17:00:00,19,Anfield,Liverpool,Coventry,,,False
+2027-01-02 17:00:00,19,The City Ground,Nott'm Forest,Fulham,,,False
+2027-01-02 17:00:00,19,Stadium of Light,Sunderland,Hull,,,False
+2027-01-02 19:30:00,19,Vitality Stadium,Bournemouth,Aston Villa,,,False
+2027-01-03 16:00:00,19,Stamford Bridge,Chelsea,Newcastle,,,False
+2027-01-03 18:30:00,19,Etihad Stadium,Man City,Spurs,,,False
+2027-01-05 21:30:00,20,The City Ground,Nott'm Forest,Hull,,,False
+2027-01-05 21:30:00,20,Hill Dickinson Stadium,Everton,Aston Villa,,,False
+2027-01-05 21:30:00,20,Emirates Stadium,Arsenal,Brentford,,,False
+2027-01-05 21:30:00,20,American Express Stadium,Brighton,Bournemouth,,,False
+2027-01-05 22:15:00,20,Stadium of Light,Sunderland,Liverpool,,,False
+2027-01-06 21:30:00,20,Selhurst Park,Crystal Palace,Chelsea,,,False
+2027-01-06 21:30:00,20,Craven Cottage,Fulham,Spurs,,,False
+2027-01-06 21:30:00,20,Portman Road,Ipswich,Coventry,,,False
+2027-01-06 22:15:00,20,Elland Road,Leeds,Man City,,,False
+2027-01-07 22:00:00,20,Old Trafford,Man Utd,Newcastle,,,False
+2027-01-16 14:30:00,21,Coventry Building Society Arena,Coventry,Everton,,,False
+2027-01-16 17:00:00,21,MKM Stadium,Hull,Arsenal,,,False
+2027-01-16 17:00:00,21,St. James' Park,Newcastle,Fulham,,,False
+2027-01-16 17:00:00,21,Etihad Stadium,Man City,Nott'm Forest,,,False
+2027-01-16 17:00:00,21,Stamford Bridge,Chelsea,Sunderland,,,False
+2027-01-16 17:00:00,21,Anfield,Liverpool,Crystal Palace,,,False
+2027-01-16 19:30:00,21,Villa Park,Aston Villa,Man Utd,,,False
+2027-01-17 16:00:00,21,Vitality Stadium,Bournemouth,Ipswich,,,False
+2027-01-17 18:30:00,21,Tottenham Hotspur Stadium,Spurs,Leeds,,,False
+2027-01-18 22:00:00,21,Gtech Community Stadium,Brentford,Brighton,,,False
+2027-01-23 17:00:00,22,Portman Road,Ipswich,Hull,,,False
+2027-01-23 17:00:00,22,Craven Cottage,Fulham,Aston Villa,,,False
+2027-01-23 19:30:00,22,Emirates Stadium,Arsenal,Newcastle,,,False
+2027-01-23 22:00:00,22,American Express Stadium,Brighton,Man City,,,False
+2027-01-24 16:00:00,22,Selhurst Park,Crystal Palace,Spurs,,,False
+2027-01-24 16:00:00,22,Hill Dickinson Stadium,Everton,Brentford,,,False
+2027-01-24 16:00:00,22,The City Ground,Nott'm Forest,Bournemouth,,,False
+2027-01-24 16:00:00,22,Stadium of Light,Sunderland,Coventry,,,False
+2027-01-24 18:30:00,22,Old Trafford,Man Utd,Liverpool,,,False
+2027-01-25 22:00:00,22,Elland Road,Leeds,Chelsea,,,False
+2027-01-30 14:30:00,23,Anfield,Liverpool,Everton,,,False
+2027-01-30 17:00:00,23,Villa Park,Aston Villa,Ipswich,,,False
+2027-01-30 17:00:00,23,St. James' Park,Newcastle,Brighton,,,False
+2027-01-30 19:30:00,23,Stamford Bridge,Chelsea,Nott'm Forest,,,False
+2027-01-31 16:00:00,23,Vitality Stadium,Bournemouth,Fulham,,,False
+2027-01-31 16:00:00,23,Coventry Building Society Arena,Coventry,Leeds,,,False
+2027-01-31 16:00:00,23,MKM Stadium,Hull,Crystal Palace,,,False
+2027-01-31 16:00:00,23,Tottenham Hotspur Stadium,Spurs,Sunderland,,,False
+2027-01-31 18:30:00,23,Etihad Stadium,Man City,Arsenal,,,False
+2027-02-01 22:00:00,23,Gtech Community Stadium,Brentford,Man Utd,,,False
+2027-02-06 17:00:00,24,The City Ground,Nott'm Forest,Brentford,,,False
+2027-02-06 17:00:00,24,Old Trafford,Man Utd,Chelsea,,,False
+2027-02-06 17:00:00,24,Stadium of Light,Sunderland,Aston Villa,,,False
+2027-02-06 17:00:00,24,Portman Road,Ipswich,Spurs,,,False
+2027-02-06 17:00:00,24,Elland Road,Leeds,Bournemouth,,,False
+2027-02-06 17:00:00,24,Hill Dickinson Stadium,Everton,Newcastle,,,False
+2027-02-06 17:00:00,24,Craven Cottage,Fulham,Man City,,,False
+2027-02-06 17:00:00,24,Selhurst Park,Crystal Palace,Coventry,,,False
+2027-02-06 17:00:00,24,American Express Stadium,Brighton,Hull,,,False
+2027-02-06 17:00:00,24,Emirates Stadium,Arsenal,Liverpool,,,False
+2027-02-10 22:00:00,25,Tottenham Hotspur Stadium,Spurs,Man City,,,False
+2027-02-10 22:00:00,25,St. James' Park,Newcastle,Chelsea,,,False
+2027-02-10 22:00:00,25,Old Trafford,Man Utd,Brighton,,,False
+2027-02-10 22:00:00,25,Portman Road,Ipswich,Arsenal,,,False
+2027-02-10 22:00:00,25,MKM Stadium,Hull,Sunderland,,,False
+2027-02-10 22:00:00,25,Craven Cottage,Fulham,Nott'm Forest,,,False
+2027-02-10 22:00:00,25,Hill Dickinson Stadium,Everton,Leeds,,,False
+2027-02-10 22:00:00,25,Selhurst Park,Crystal Palace,Brentford,,,False
+2027-02-10 22:00:00,25,Coventry Building Society Arena,Coventry,Liverpool,,,False
+2027-02-10 22:00:00,25,Villa Park,Aston Villa,Bournemouth,,,False
+2027-02-20 17:00:00,26,The City Ground,Nott'm Forest,Man Utd,,,False
+2027-02-20 17:00:00,26,Stadium of Light,Sunderland,Everton,,,False
+2027-02-20 17:00:00,26,Anfield,Liverpool,Hull,,,False
+2027-02-20 17:00:00,26,Elland Road,Leeds,Aston Villa,,,False
+2027-02-20 17:00:00,26,Etihad Stadium,Man City,Newcastle,,,False
+2027-02-20 17:00:00,26,American Express Stadium,Brighton,Spurs,,,False
+2027-02-20 17:00:00,26,Gtech Community Stadium,Brentford,Coventry,,,False
+2027-02-20 17:00:00,26,Emirates Stadium,Arsenal,Fulham,,,False
+2027-02-20 17:00:00,26,Vitality Stadium,Bournemouth,Crystal Palace,,,False
+2027-02-20 17:00:00,26,Stamford Bridge,Chelsea,Ipswich,,,False
+2027-02-27 17:00:00,27,Tottenham Hotspur Stadium,Spurs,Liverpool,,,False
+2027-02-27 17:00:00,27,St. James' Park,Newcastle,Brentford,,,False
+2027-02-27 17:00:00,27,Portman Road,Ipswich,Brighton,,,False
+2027-02-27 17:00:00,27,MKM Stadium,Hull,Man City,,,False
+2027-02-27 17:00:00,27,Old Trafford,Man Utd,Arsenal,,,False
+2027-02-27 17:00:00,27,Hill Dickinson Stadium,Everton,Nott'm Forest,,,False
+2027-02-27 17:00:00,27,Selhurst Park,Crystal Palace,Sunderland,,,False
+2027-02-27 17:00:00,27,Coventry Building Society Arena,Coventry,Bournemouth,,,False
+2027-02-27 17:00:00,27,Villa Park,Aston Villa,Chelsea,,,False
+2027-02-27 17:00:00,27,Craven Cottage,Fulham,Leeds,,,False
+2027-03-03 22:00:00,28,Stadium of Light,Sunderland,Man Utd,,,False
+2027-03-03 22:00:00,28,Vitality Stadium,Bournemouth,Spurs,,,False
+2027-03-03 22:00:00,28,Emirates Stadium,Arsenal,Crystal Palace,,,False
+2027-03-03 22:00:00,28,Gtech Community Stadium,Brentford,Ipswich,,,False
+2027-03-03 22:00:00,28,American Express Stadium,Brighton,Fulham,,,False
+2027-03-03 22:00:00,28,Stamford Bridge,Chelsea,Coventry,,,False
+2027-03-03 22:00:00,28,Elland Road,Leeds,Hull,,,False
+2027-03-03 22:00:00,28,Anfield,Liverpool,Aston Villa,,,False
+2027-03-03 22:00:00,28,Etihad Stadium,Man City,Everton,,,False
+2027-03-03 22:00:00,28,The City Ground,Nott'm Forest,Newcastle,,,False
+2027-03-13 17:00:00,29,Old Trafford,Man Utd,Everton,,,False
+2027-03-13 17:00:00,29,Anfield,Liverpool,Ipswich,,,False
+2027-03-13 17:00:00,29,Tottenham Hotspur Stadium,Spurs,Nott'm Forest,,,False
+2027-03-13 17:00:00,29,Stadium of Light,Sunderland,Brentford,,,False
+2027-03-13 17:00:00,29,Elland Road,Leeds,Brighton,,,False
+2027-03-13 17:00:00,29,Coventry Building Society Arena,Coventry,Man City,,,False
+2027-03-13 17:00:00,29,Selhurst Park,Crystal Palace,Fulham,,,False
+2027-03-13 17:00:00,29,Stamford Bridge,Chelsea,Arsenal,,,False
+2027-03-13 17:00:00,29,Villa Park,Aston Villa,Hull,,,False
+2027-03-13 17:00:00,29,Vitality Stadium,Bournemouth,Newcastle,,,False
+2027-03-20 17:00:00,30,The City Ground,Nott'm Forest,Aston Villa,,,False
+2027-03-20 17:00:00,30,St. James' Park,Newcastle,Leeds,,,False
+2027-03-20 17:00:00,30,Etihad Stadium,Man City,Man Utd,,,False
+2027-03-20 17:00:00,30,Portman Road,Ipswich,Crystal Palace,,,False
+2027-03-20 17:00:00,30,MKM Stadium,Hull,Chelsea,,,False
+2027-03-20 17:00:00,30,Hill Dickinson Stadium,Everton,Spurs,,,False
+2027-03-20 17:00:00,30,American Express Stadium,Brighton,Coventry,,,False
+2027-03-20 17:00:00,30,Gtech Community Stadium,Brentford,Bournemouth,,,False
+2027-03-20 17:00:00,30,Emirates Stadium,Arsenal,Sunderland,,,False
+2027-03-20 17:00:00,30,Craven Cottage,Fulham,Liverpool,,,False
+2027-04-10 16:00:00,31,Anfield,Liverpool,Newcastle,,,False
+2027-04-10 16:00:00,31,Tottenham Hotspur Stadium,Spurs,Brentford,,,False
+2027-04-10 16:00:00,31,Stadium of Light,Sunderland,Ipswich,,,False
+2027-04-10 16:00:00,31,Old Trafford,Man Utd,Hull,,,False
+2027-04-10 16:00:00,31,Elland Road,Leeds,Nott'm Forest,,,False
+2027-04-10 16:00:00,31,Selhurst Park,Crystal Palace,Everton,,,False
+2027-04-10 16:00:00,31,Stamford Bridge,Chelsea,Fulham,,,False
+2027-04-10 16:00:00,31,Villa Park,Aston Villa,Brighton,,,False
+2027-04-10 16:00:00,31,Vitality Stadium,Bournemouth,Man City,,,False
+2027-04-10 16:00:00,31,Coventry Building Society Arena,Coventry,Arsenal,,,False
+2027-04-17 16:00:00,32,The City Ground,Nott'm Forest,Liverpool,,,False
+2027-04-17 16:00:00,32,Emirates Stadium,Arsenal,Aston Villa,,,False
+2027-04-17 16:00:00,32,Gtech Community Stadium,Brentford,Leeds,,,False
+2027-04-17 16:00:00,32,American Express Stadium,Brighton,Chelsea,,,False
+2027-04-17 16:00:00,32,Hill Dickinson Stadium,Everton,Bournemouth,,,False
+2027-04-17 16:00:00,32,Craven Cottage,Fulham,Sunderland,,,False
+2027-04-17 16:00:00,32,MKM Stadium,Hull,Coventry,,,False
+2027-04-17 16:00:00,32,Portman Road,Ipswich,Man Utd,,,False
+2027-04-17 16:00:00,32,Etihad Stadium,Man City,Crystal Palace,,,False
+2027-04-17 16:00:00,32,St. James' Park,Newcastle,Spurs,,,False
+2027-04-24 16:00:00,33,St. James' Park,Newcastle,Ipswich,,,False
+2027-04-24 16:00:00,33,Tottenham Hotspur Stadium,Spurs,Hull,,,False
+2027-04-24 16:00:00,33,Old Trafford,Man Utd,Crystal Palace,,,False
+2027-04-24 16:00:00,33,Elland Road,Leeds,Liverpool,,,False
+2027-04-24 16:00:00,33,The City Ground,Nott'm Forest,Sunderland,,,False
+2027-04-24 16:00:00,33,Stamford Bridge,Chelsea,Man City,,,False
+2027-04-24 16:00:00,33,Gtech Community Stadium,Brentford,Fulham,,,False
+2027-04-24 16:00:00,33,Villa Park,Aston Villa,Coventry,,,False
+2027-04-24 16:00:00,33,Hill Dickinson Stadium,Everton,Brighton,,,False
+2027-04-24 16:00:00,33,Vitality Stadium,Bournemouth,Arsenal,,,False
+2027-05-01 17:00:00,34,Stadium of Light,Sunderland,Newcastle,,,False
+2027-05-01 17:00:00,34,Etihad Stadium,Man City,Brentford,,,False
+2027-05-01 17:00:00,34,Anfield,Liverpool,Chelsea,,,False
+2027-05-01 17:00:00,34,Portman Road,Ipswich,Leeds,,,False
+2027-05-01 17:00:00,34,MKM Stadium,Hull,Bournemouth,,,False
+2027-05-01 17:00:00,34,Craven Cottage,Fulham,Everton,,,False
+2027-05-01 17:00:00,34,Selhurst Park,Crystal Palace,Aston Villa,,,False
+2027-05-01 17:00:00,34,Coventry Building Society Arena,Coventry,Man Utd,,,False
+2027-05-01 17:00:00,34,American Express Stadium,Brighton,Nott'm Forest,,,False
+2027-05-01 17:00:00,34,Emirates Stadium,Arsenal,Spurs,,,False
+2027-05-08 17:00:00,35,The City Ground,Nott'm Forest,Crystal Palace,,,False
+2027-05-08 17:00:00,35,Tottenham Hotspur Stadium,Spurs,Chelsea,,,False
+2027-05-08 17:00:00,35,Etihad Stadium,Man City,Liverpool,,,False
+2027-05-08 17:00:00,35,Elland Road,Leeds,Arsenal,,,False
+2027-05-08 17:00:00,35,St. James' Park,Newcastle,Coventry,,,False
+2027-05-08 17:00:00,35,Hill Dickinson Stadium,Everton,Hull,,,False
+2027-05-08 17:00:00,35,American Express Stadium,Brighton,Sunderland,,,False
+2027-05-08 17:00:00,35,Gtech Community Stadium,Brentford,Aston Villa,,,False
+2027-05-08 17:00:00,35,Vitality Stadium,Bournemouth,Man Utd,,,False
+2027-05-08 17:00:00,35,Craven Cottage,Fulham,Ipswich,,,False
+2027-05-15 17:00:00,36,Stadium of Light,Sunderland,Bournemouth,,,False
+2027-05-15 17:00:00,36,Old Trafford,Man Utd,Leeds,,,False
+2027-05-15 17:00:00,36,Portman Road,Ipswich,Man City,,,False
+2027-05-15 17:00:00,36,MKM Stadium,Hull,Fulham,,,False
+2027-05-15 17:00:00,36,Anfield,Liverpool,Brentford,,,False
+2027-05-15 17:00:00,36,Coventry Building Society Arena,Coventry,Spurs,,,False
+2027-05-15 17:00:00,36,Stamford Bridge,Chelsea,Everton,,,False
+2027-05-15 17:00:00,36,Villa Park,Aston Villa,Newcastle,,,False
+2027-05-15 17:00:00,36,Emirates Stadium,Arsenal,Nott'm Forest,,,False
+2027-05-15 17:00:00,36,Selhurst Park,Crystal Palace,Brighton,,,False
+2027-05-23 17:00:00,37,Tottenham Hotspur Stadium,Spurs,Man Utd,,,False
+2027-05-23 17:00:00,37,Vitality Stadium,Bournemouth,Chelsea,,,False
+2027-05-23 17:00:00,37,Gtech Community Stadium,Brentford,Hull,,,False
+2027-05-23 17:00:00,37,American Express Stadium,Brighton,Liverpool,,,False
+2027-05-23 17:00:00,37,Hill Dickinson Stadium,Everton,Arsenal,,,False
+2027-05-23 17:00:00,37,Craven Cottage,Fulham,Coventry,,,False
+2027-05-23 17:00:00,37,Elland Road,Leeds,Sunderland,,,False
+2027-05-23 17:00:00,37,Etihad Stadium,Man City,Aston Villa,,,False
+2027-05-23 17:00:00,37,St. James' Park,Newcastle,Crystal Palace,,,False
+2027-05-23 17:00:00,37,The City Ground,Nott'm Forest,Ipswich,,,False
+2027-05-30 18:00:00,38,Portman Road,Ipswich,Everton,,,False
+2027-05-30 18:00:00,38,MKM Stadium,Hull,Newcastle,,,False
+2027-05-30 18:00:00,38,Anfield,Liverpool,Bournemouth,,,False
+2027-05-30 18:00:00,38,Selhurst Park,Crystal Palace,Leeds,,,False
+2027-05-30 18:00:00,38,Old Trafford,Man Utd,Fulham,,,False
+2027-05-30 18:00:00,38,Stamford Bridge,Chelsea,Brentford,,,False
+2027-05-30 18:00:00,38,Villa Park,Aston Villa,Spurs,,,False
+2027-05-30 18:00:00,38,Emirates Stadium,Arsenal,Brighton,,,False
+2027-05-30 18:00:00,38,Coventry Building Society Arena,Coventry,Nott'm Forest,,,False
+2027-05-30 18:00:00,38,Stadium of Light,Sunderland,Man City,,,False
