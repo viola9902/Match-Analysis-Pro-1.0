@@ -25,19 +25,5 @@
     "status": "pending",
     "hg": null,
     "ag": null
-  },
-  {
-    "league": "Premier_League",
-    "date": "2026-12-26",
-    "home": "Aston Villa",
-    "away": "Leeds",
-    "p_1x2": "—",
-    "p_btts": "—",
-    "p_ou25": "—",
-    "p_ou35": "—",
-    "p_ou45": "—",
-    "status": "pending",
-    "hg": null,
-    "ag": null
   }
 ]
