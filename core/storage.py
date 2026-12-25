@@ -122,3 +122,30 @@ def restore_state_from_github(load_csv_bytes_fn):
                 if raw:
                     league_name = item["name"][:-4]
                     st.session_state["trained"][league_name] = pickle.loads(raw)
+                    LOG_DIR = "data/logs"
+PREDICTIONS_LOG_PATH = f"{LOG_DIR}/predictions_log.json"
+ACCUMULATOR_LOG_PATH = f"{LOG_DIR}/accumulator_log.json"
+
+
+def persist_predictions_log(records: list[dict]):
+    os.makedirs(LOG_DIR, exist_ok=True)
+    raw = json.dumps(records, ensure_ascii=False, indent=2, default=str).encode("utf-8")
+    with open(PREDICTIONS_LOG_PATH, "wb") as f:
+        f.write(raw)
+    return save_bytes_to_github(
+        PREDICTIONS_LOG_PATH,
+        raw,
+        "chore: sync predictions log",
+    )
+
+
+def restore_predictions_log() -> list[dict]:
+    raw = download_github_bytes(PREDICTIONS_LOG_PATH)
+    if not raw:
+        return []
+    try:
+        data = json.loads(raw.decode("utf-8"))
+        return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
